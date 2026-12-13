@@ -1,6 +1,6 @@
 # EdgeFleet.AI – Cricket Activity Tagging
 
-One pipeline that takes broadcast cricket footage and produces processed MP4s with:
+THis pipeline takes broadcast cricket footage and produces processed MP4s with:
 
 * **Task 1 – delivery outcome** (wide, four, six, normal; leg bye not trained, see below):
   frozen CLIP ViT-B/32 features + a temporal convolutional network, compared with a fine-tuned
@@ -9,8 +9,6 @@ One pipeline that takes broadcast cricket footage and produces processed MP4s wi
   umpire, wicketkeeper, other) from the broadcast camera layout, kit colour and camera-compensated motion.
 * Per-frame annotations (CSV + JSON) with detector, role and class confidences.
 
-The full method, decisions, results and limitations are in the technical report:
-**[docs/technical_report.pdf](docs/technical_report.pdf)**.
 
 ## Results
 
@@ -49,13 +47,7 @@ sudo apt install -y ffmpeg git python3-venv      # Ubuntu / WSL
 ./run_demo.sh                                    # or: ./run_demo.sh path/to/your_clips/
 ```
 
-`run_demo.sh` creates a virtual env and installs `requirements.txt` (first run only),
-downloads the 12 public broadcast test clips (from
-[nandeeshib/Multimodal-Action-Recognition-on-Cricket-Dataset](https://github.com/nandeeshib/Multimodal-Action-Recognition-on-Cricket-Dataset),
-never used for training), runs Task 1 + Task 2 on each clip and prints the clip verdicts.
-Results go to `demo_outputs/`: `<clip>_full.mp4` (role boxes `#id ROLE conf`, outcome panel,
-live class probabilities, event banner), `<clip>_players.csv` (one row per person per frame),
-`<clip>_frames.csv` (one row per frame) and `<clip>_full.json`.
+`run_demo.sh` creates a virtual env and installs `requirements.txt` ,
 
 * Uses the GPU when available; on CPU expect about 1–3 minutes per clip.
 * CLIP, YOLO11s and Kinetics weights download automatically. The 3D CNN weights (~125 MB) are
@@ -198,7 +190,7 @@ clip ──► sample 5 fps ──► frozen CLIP ViT-B/32 on 3 crops ──► 
   * **stream mode** (untrimmed footage): uses 6 s causal windows, EMA smoothing and
     hysteresis thresholds to produce event segments with start and end times.
 
-### 0. Mine clips from highlight compilations (fast way to get fours, sixes and so on)
+### 0. Mine clips from highlight compilations
 
 ```bash
 python scripts/mine_compilation.py --url "<youtube url of a sixes compilation>" \

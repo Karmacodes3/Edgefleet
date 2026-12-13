@@ -1,0 +1,15 @@
+names:
+- Batsman
+- Bowler
+- Umpire
+- Wicketkeeper
+nc: 4
+roboflow:
+  license: CC BY 4.0
+  project: cricket_player_detection-uvr6z
+  url: https://universe.roboflow.com/richa/cricket_player_detection-uvr6z/dataset/1
+  version: 1
+  workspace: richa
+test: /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/datasets/roboflow_roles/test/images
+train: /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/datasets/roboflow_roles/train/images
+val: /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/datasets/roboflow_roles/valid/images

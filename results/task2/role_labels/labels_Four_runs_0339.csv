@@ -1,0 +1,4 @@
+video,track_id,image,pred_role,pred_sub_role,true_role
+Four_runs_0339.mp4,1,Four_runs_0339_track1.jpg,other,unassigned,other
+Four_runs_0339.mp4,146,Four_runs_0339_track146.jpg,other,unassigned,other
+Four_runs_0339.mp4,167,Four_runs_0339_track167.jpg,other,unassigned,other

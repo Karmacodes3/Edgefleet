@@ -1,0 +1,250 @@
+
+=== [04:31:06] index videos in /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/datasets ===
+161 videos indexed; per class:
+     21 normal folder:test
+     66 normal folder:train
+     12 wide folder:test
+     62 wide folder:train
+split mode: regroup
+
+=== [04:31:06] normalise local clips ===
+[ok]   loc_normal_test_legalballs31_ normal
+[ok]   loc_normal_test_legalballs32_ normal
+[ok]   loc_normal_test_legalballs33 normal
+[ok]   loc_normal_test_legalballs34 normal
+[ok]   loc_normal_test_legalballs35 normal
+[ok]   loc_normal_test_legalballs36 normal
+[ok]   loc_normal_test_legalballs37 normal
+[ok]   loc_normal_test_legalballs38 normal
+[ok]   loc_normal_test_legalballs39_ normal
+[ok]   loc_normal_test_v10_lb normal
+[ok]   loc_normal_test_v10_lb_mirr normal
+[ok]   loc_normal_test_v11_lb normal
+[ok]   loc_normal_test_v11_lb_mirr normal
+[ok]   loc_normal_test_v12_lb normal
+[ok]   loc_normal_test_v12_lb_mirr normal
+[ok]   loc_normal_test_v13_lb normal
+[ok]   loc_normal_test_v13_lb_mirr normal
+[ok]   loc_normal_test_v8_lb normal
+[ok]   loc_normal_test_v8_lb_mirr normal
+[ok]   loc_normal_test_v9_lb normal
+[ok]   loc_normal_test_v9_lb_mirr normal
+[ok]   loc_wide_test_w11    wide
+[ok]   loc_wide_test_w11_mirr wide
+[ok]   loc_wide_test_w12    wide
+[ok]   loc_wide_test_w12_mirr wide
+[ok]   loc_wide_test_w13    wide
+[ok]   loc_wide_test_w13_mirr wide
+[ok]   loc_wide_test_w15    wide
+[ok]   loc_wide_test_w15_mirr wide
+[ok]   loc_wide_test_w16    wide
+[ok]   loc_wide_test_w16_mirr wide
+[ok]   loc_wide_test_w7     wide
+[ok]   loc_wide_test_w7_mirr wide
+[ok]   loc_normal_train_legalballs14_ normal
+[ok]   loc_normal_train_legalballs14__mirr normal
+[ok]   loc_normal_train_legalballs15 normal
+[ok]   loc_normal_train_legalballs15_mirr normal
+[ok]   loc_normal_train_legalballs16 normal
+[ok]   loc_normal_train_legalballs16_mirr normal
+[ok]   loc_normal_train_legalballs17 normal
+[ok]   loc_normal_train_legalballs17_mirr normal
+[ok]   loc_normal_train_legalballs18_ normal
+[ok]   loc_normal_train_legalballs18__mirr normal
+[ok]   loc_normal_train_legalballs19 normal
+[ok]   loc_normal_train_legalballs19_mirr normal
+[ok]   loc_normal_train_legalballs20_ normal
+[ok]   loc_normal_train_legalballs20__mirr normal
+[ok]   loc_normal_train_legalballs21_ normal
+[ok]   loc_normal_train_legalballs21__mirr normal
+[ok]   loc_normal_train_legalballs22 normal
+[ok]   loc_normal_train_legalballs22_mirr normal
+[ok]   loc_normal_train_legalballs23 normal
+[ok]   loc_normal_train_legalballs23_mirr normal
+[ok]   loc_normal_train_legalballs24_ normal
+[ok]   loc_normal_train_legalballs24__mirr normal
+[ok]   loc_normal_train_legalballs25_ normal
+[ok]   loc_normal_train_legalballs25__mirr normal
+[ok]   loc_normal_train_legalballs26 normal
+[ok]   loc_normal_train_legalballs26_mirr normal
+[ok]   loc_normal_train_legalballs27_ normal
+[ok]   loc_normal_train_legalballs27__mirr normal
+[ok]   loc_normal_train_legalballs28 normal
+[ok]   loc_normal_train_legalballs28_mirr normal
+[ok]   loc_normal_train_legalballs29 normal
+[ok]   loc_normal_train_legalballs29_mirr normal
+[ok]   loc_normal_train_legalballs30_ normal
+[ok]   loc_normal_train_legalballs30__mirr normal
+[ok]   loc_normal_train_legalballs40 normal
+[ok]   loc_normal_train_legalballs41 normal
+[ok]   loc_normal_train_legalballs42 normal
+[ok]   loc_normal_train_legalballs43 normal
+[ok]   loc_normal_train_legalballs44 normal
+[ok]   loc_normal_train_legalballs45 normal
+[ok]   loc_normal_train_legalballs46 normal
+[ok]   loc_normal_train_legalballs47 normal
+[ok]   loc_normal_train_legalballs48 normal
+[ok]   loc_normal_train_legalballs49 normal
+[ok]   loc_normal_train_legalballs50 normal
+[ok]   loc_normal_train_legalballs51 normal
+[ok]   loc_normal_train_legalballs52 normal
+[ok]   loc_normal_train_legalballs53t normal
+[ok]   loc_normal_train_legalballs54_ normal
+[ok]   loc_normal_train_legalballs55 normal
+[ok]   loc_normal_train_legalballs57 normal
+[ok]   loc_normal_train_legalballs58 normal
+[ok]   loc_normal_train_v1_lb normal
+[ok]   loc_normal_train_v1_lb_mirr normal
+[ok]   loc_normal_train_v2_lb normal
+[ok]   loc_normal_train_v2_lb_mirr normal
+[ok]   loc_normal_train_v3_lb normal
+[ok]   loc_normal_train_v3_lb_mirr normal
+[ok]   loc_normal_train_v4_lb normal
+[ok]   loc_normal_train_v4_lb_mirr normal
+[ok]   loc_normal_train_v5_lb normal
+[ok]   loc_normal_train_v5_lb_mirr normal
+[ok]   loc_normal_train_v6_lb normal
+[ok]   loc_normal_train_v6_lb_mirr normal
+[ok]   loc_normal_train_v7_lb normal
+[ok]   loc_normal_train_v7_lb_mirr normal
+[ok]   loc_wide_train_v1    wide
+[ok]   loc_wide_train_v10   wide
+[ok]   loc_wide_train_v10_mirr wide
+[ok]   loc_wide_train_v11   wide
+[ok]   loc_wide_train_v11_mirr wide
+[ok]   loc_wide_train_v12   wide
+[ok]   loc_wide_train_v12_mirr wide
+[ok]   loc_wide_train_v13   wide
+[ok]   loc_wide_train_v13_mirr wide
+[ok]   loc_wide_train_v14   wide
+[ok]   loc_wide_train_v14_mirr wide
+[ok]   loc_wide_train_v15   wide
+[ok]   loc_wide_train_v15_mirr wide
+[ok]   loc_wide_train_v16   wide
+[ok]   loc_wide_train_v16_mirr wide
+[ok]   loc_wide_train_v17   wide
+[ok]   loc_wide_train_v17_mirr wide
+[ok]   loc_wide_train_v1_mirr wide
+[ok]   loc_wide_train_v2    wide
+[ok]   loc_wide_train_v2_mirr wide
+[ok]   loc_wide_train_v3    wide
+[ok]   loc_wide_train_v3_mirr wide
+[ok]   loc_wide_train_v4    wide
+[ok]   loc_wide_train_v4_mirr wide
+[ok]   loc_wide_train_v7    wide
+[ok]   loc_wide_train_v7_mirr wide
+[ok]   loc_wide_train_v8    wide
+[ok]   loc_wide_train_v8_mirr wide
+[ok]   loc_wide_train_v9    wide
+[ok]   loc_wide_train_v9_mirr wide
+[ok]   loc_wide_train_w1    wide
+[ok]   loc_wide_train_w1_mirr wide
+[ok]   loc_wide_train_w2    wide
+[ok]   loc_wide_train_w2_mirr wide
+[ok]   loc_wide_train_w3    wide
+[ok]   loc_wide_train_w3_mirr wide
+[ok]   loc_wide_train_w4    wide
+[ok]   loc_wide_train_w4_mirr wide
+[ok]   loc_wide_train_w5    wide
+[ok]   loc_wide_train_w5_mirr wide
+[ok]   loc_wide_train_w6    wide
+[ok]   loc_wide_train_w6_mirr wide
+[ok]   loc_wide_train_wideballs1_ wide
+[ok]   loc_wide_train_wideballs1__mirr wide
+[ok]   loc_wide_train_wideballs10 wide
+[ok]   loc_wide_train_wideballs10_mirr wide
+[ok]   loc_wide_train_wideballs2 wide
+[ok]   loc_wide_train_wideballs2_mirr wide
+[ok]   loc_wide_train_wideballs3 wide
+[ok]   loc_wide_train_wideballs3_mirr wide
+[ok]   loc_wide_train_wideballs4 wide
+[ok]   loc_wide_train_wideballs4_mirr wide
+[ok]   loc_wide_train_wideballs5 wide
+[ok]   loc_wide_train_wideballs5_mirr wide
+[ok]   loc_wide_train_wideballs6 wide
+[ok]   loc_wide_train_wideballs6_mirr wide
+[ok]   loc_wide_train_wideballs7 wide
+[ok]   loc_wide_train_wideballs7_mirr wide
+[ok]   loc_wide_train_wideballs8_ wide
+[ok]   loc_wide_train_wideballs8__mirr wide
+[ok]   loc_wide_train_wideballs9 wide
+[ok]   loc_wide_train_wideballs9_mirr wide
+
+161 clips in data/manifest_local.csv; 0 failed
+label
+normal    87
+wide      74
+manifests: data/manifest_local.csv
+
+=== [04:32:37] extract clip features ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 11304.34it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clips:   0%|          | 0/161 [00:00<?, ?it/s]clips:   1%|          | 1/161 [00:06<18:07,  6.80s/it]clips:   1%|          | 2/161 [00:07<08:56,  3.38s/it]clips:   2%|▏         | 3/161 [00:08<05:24,  2.05s/it]clips:   2%|▏         | 4/161 [00:08<03:42,  1.41s/it]clips:   3%|▎         | 5/161 [00:08<02:36,  1.01s/it]clips:   4%|▎         | 6/161 [00:09<01:55,  1.34it/s]clips:   4%|▍         | 7/161 [00:09<01:37,  1.59it/s]clips:   5%|▍         | 8/161 [00:09<01:20,  1.91it/s]clips:   6%|▌         | 9/161 [00:10<01:06,  2.27it/s]clips:   6%|▌         | 10/161 [00:26<13:24,  5.33s/it]clips:   7%|▋         | 11/161 [00:26<09:25,  3.77s/it]clips:   7%|▋         | 12/161 [00:26<06:41,  2.69s/it]clips:  16%|█▌        | 25/161 [00:31<01:38,  1.39it/s]clips:  16%|█▌        | 26/161 [00:32<01:35,  1.41it/s]clips:  17%|█▋        | 27/161 [00:33<01:35,  1.40it/s]clips:  17%|█▋        | 28/161 [00:33<01:31,  1.46it/s]clips:  18%|█▊        | 29/161 [00:34<01:26,  1.52it/s]clips:  19%|█▊        | 30/161 [00:34<01:26,  1.52it/s]clips:  19%|█▉        | 31/161 [00:35<01:27,  1.49it/s]clips:  20%|█▉        | 32/161 [00:35<01:20,  1.60it/s]clips:  20%|██        | 33/161 [00:36<01:11,  1.79it/s]clips:  21%|██        | 34/161 [00:36<01:01,  2.08it/s]clips:  22%|██▏       | 35/161 [00:36<00:54,  2.31it/s]clips:  22%|██▏       | 36/161 [00:37<00:46,  2.67it/s]clips:  23%|██▎       | 37/161 [00:37<00:42,  2.94it/s]clips:  24%|██▎       | 38/161 [00:37<00:39,  3.11it/s]clips:  24%|██▍       | 39/161 [00:37<00:40,  3.05it/s]clips:  25%|██▍       | 40/161 [00:38<00:36,  3.35it/s]clips:  25%|██▌       | 41/161 [00:38<00:35,  3.40it/s]clips:  26%|██▌       | 42/161 [00:38<00:33,  3.53it/s]clips:  27%|██▋       | 43/161 [00:38<00:31,  3.69it/s]clips:  27%|██▋       | 44/161 [00:39<00:34,  3.38it/s]clips:  28%|██▊       | 45/161 [00:39<00:37,  3.08it/s]clips:  29%|██▊       | 46/161 [00:40<00:37,  3.04it/s]clips:  29%|██▉       | 47/161 [00:40<00:36,  3.08it/s]clips:  30%|██▉       | 48/161 [00:40<00:34,  3.30it/s]clips:  30%|███       | 49/161 [00:40<00:32,  3.41it/s]clips:  31%|███       | 50/161 [00:41<00:34,  3.22it/s]clips:  32%|███▏      | 51/161 [00:41<00:36,  3.03it/s]clips:  32%|███▏      | 52/161 [00:41<00:35,  3.04it/s]clips:  33%|███▎      | 53/161 [00:42<00:34,  3.10it/s]clips:  34%|███▎      | 54/161 [00:42<00:32,  3.33it/s]clips:  34%|███▍      | 55/161 [00:42<00:30,  3.45it/s]clips:  35%|███▍      | 56/161 [00:43<00:30,  3.41it/s]clips:  35%|███▌      | 57/161 [00:43<00:29,  3.55it/s]clips:  36%|███▌      | 58/161 [00:43<00:29,  3.45it/s]clips:  37%|███▋      | 59/161 [00:43<00:28,  3.61it/s]clips:  37%|███▋      | 60/161 [00:44<00:26,  3.78it/s]clips:  38%|███▊      | 61/161 [00:44<00:26,  3.81it/s]clips:  39%|███▊      | 62/161 [00:44<00:27,  3.61it/s]clips:  39%|███▉      | 63/161 [00:44<00:27,  3.55it/s]clips:  40%|███▉      | 64/161 [00:45<00:26,  3.68it/s]clips:  40%|████      | 65/161 [00:45<00:25,  3.76it/s]clips:  41%|████      | 66/161 [00:45<00:24,  3.92it/s]clips:  42%|████▏     | 67/161 [00:45<00:22,  4.17it/s]clips:  42%|████▏     | 68/161 [00:46<00:22,  4.11it/s]clips:  43%|████▎     | 69/161 [00:46<00:22,  4.18it/s]clips:  43%|████▎     | 70/161 [00:46<00:22,  4.06it/s]clips:  44%|████▍     | 71/161 [00:46<00:22,  4.02it/s]clips:  56%|█████▌    | 90/161 [00:51<00:17,  4.00it/s]clips:  57%|█████▋    | 91/161 [00:51<00:17,  4.01it/s]clips:  57%|█████▋    | 92/161 [00:52<00:17,  4.04it/s]clips:  58%|█████▊    | 93/161 [00:52<00:16,  4.11it/s]clips:  58%|█████▊    | 94/161 [00:52<00:19,  3.42it/s]clips:  59%|█████▉    | 95/161 [00:53<00:22,  2.91it/s]clips:  60%|█████▉    | 96/161 [00:53<00:23,  2.81it/s]clips:  60%|██████    | 97/161 [00:54<00:21,  3.03it/s]clips:  61%|██████    | 98/161 [00:54<00:20,  3.09it/s]clips:  61%|██████▏   | 99/161 [00:54<00:22,  2.81it/s]clips:  62%|██████▏   | 100/161 [00:55<00:26,  2.27it/s]clips:  63%|██████▎   | 101/161 [00:56<00:31,  1.92it/s]clips:  63%|██████▎   | 102/161 [00:56<00:27,  2.16it/s]clips:  64%|██████▍   | 103/161 [00:57<00:26,  2.19it/s]clips:  65%|██████▍   | 104/161 [00:57<00:28,  1.98it/s]clips:  65%|██████▌   | 105/161 [00:58<00:26,  2.11it/s]clips:  66%|██████▌   | 106/161 [00:58<00:25,  2.17it/s]clips:  66%|██████▋   | 107/161 [00:58<00:21,  2.56it/s]clips:  67%|██████▋   | 108/161 [00:59<00:18,  2.84it/s]clips:  68%|██████▊   | 109/161 [00:59<00:23,  2.19it/s]clips:  68%|██████▊   | 110/161 [01:00<00:22,  2.25it/s]clips:  69%|██████▉   | 111/161 [01:00<00:23,  2.16it/s]clips:  70%|██████▉   | 112/161 [01:01<00:25,  1.89it/s]clips:  70%|███████   | 113/161 [01:01<00:25,  1.89it/s]clips:  71%|███████   | 114/161 [01:02<00:23,  2.01it/s]clips:  71%|███████▏  | 115/161 [01:02<00:22,  2.08it/s]clips:  72%|███████▏  | 116/161 [01:03<00:19,  2.32it/s]clips:  73%|███████▎  | 117/161 [01:03<00:17,  2.54it/s]clips:  73%|███████▎  | 118/161 [01:03<00:16,  2.68it/s]clips:  74%|███████▍  | 119/161 [01:03<00:14,  2.97it/s]clips:  75%|███████▍  | 120/161 [01:04<00:12,  3.27it/s]clips:  75%|███████▌  | 121/161 [01:04<00:11,  3.42it/s]clips:  76%|███████▌  | 122/161 [01:04<00:13,  2.84it/s]clips:  76%|███████▋  | 123/161 [01:05<00:13,  2.90it/s]clips:  77%|███████▋  | 124/161 [01:05<00:11,  3.17it/s]clips:  78%|███████▊  | 125/161 [01:05<00:10,  3.39it/s]clips:  78%|███████▊  | 126/161 [01:05<00:09,  3.83it/s]clips:  79%|███████▉  | 127/161 [01:06<00:08,  4.18it/s]clips:  80%|███████▉  | 128/161 [01:06<00:07,  4.37it/s]clips:  87%|████████▋ | 140/161 [01:11<00:08,  2.38it/s]clips:  96%|█████████▋| 155/161 [01:16<00:02,  2.72it/s]clips:  97%|█████████▋| 156/161 [01:17<00:01,  2.75it/s]clips:  98%|█████████▊| 157/161 [01:17<00:01,  2.77it/s]clips:  98%|█████████▊| 158/161 [01:17<00:01,  2.78it/s]clips:  99%|█████████▉| 159/161 [01:18<00:00,  2.81it/s]clips:  99%|█████████▉| 160/161 [01:18<00:00,  2.78it/s]clips: 100%|██████████| 161/161 [01:18<00:00,  2.84it/s]clips: 100%|██████████| 161/161 [01:18<00:00,  2.04it/s]
+features in data/features/clip ({'backbone': 'clip', 'crops': ['full', 'center', 'batting'], 'dim': 1536, 'pretrained': True, 'fps': 5.0})
+
+=== [04:49:51] train ===
+/home/rohan/.venvs/edgefleet/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+clips per split / class:
+split   test  train  val
+label                   
+normal    18     54   15
+wide      16     46   12
+{'epoch': 1, 'train_loss': 7.3705, 'val_acc': 0.0, 'val_macro_f1': 0.0, 'val_loss': 2.6724}
+{'epoch': 5, 'train_loss': 6.8835, 'val_acc': 0.0, 'val_macro_f1': 0.0, 'val_loss': 1.7221}
+{'epoch': 10, 'train_loss': 6.2951, 'val_acc': 0.4815, 'val_macro_f1': 0.4167, 'val_loss': 1.2528}
+{'epoch': 15, 'train_loss': 5.8279, 'val_acc': 0.4074, 'val_macro_f1': 0.2821, 'val_loss': 1.3689}
+{'epoch': 20, 'train_loss': 5.5995, 'val_acc': 0.0, 'val_macro_f1': 0.0, 'val_loss': 1.6674}
+{'epoch': 25, 'train_loss': 5.4427, 'val_acc': 0.4074, 'val_macro_f1': 0.3188, 'val_loss': 1.352}
+{'epoch': 30, 'train_loss': 5.4133, 'val_acc': 0.6296, 'val_macro_f1': 0.382, 'val_loss': 1.3005}
+early stop at epoch 34
+best epoch 14 -> runs/activity/best.pt
+pooled-feature logistic-regression baseline: {'val': {'acc': 1.0, 'macro_f1': 1.0}, 'test': {'acc': 1.0, 'macro_f1': 1.0}}
+
+=== [04:50:38] evaluate on held-out test split ===
+              precision    recall  f1-score   support
+
+      normal       1.00      1.00      1.00        18
+        wide       1.00      0.88      0.93        16
+         six       0.00      0.00      0.00         0
+
+    accuracy                           0.94        34
+   macro avg       0.67      0.62      0.64        34
+weighted avg       1.00      0.94      0.97        34
+
+accuracy 0.941  macro-F1 0.644  | boundary-merged macro-F1 0.644
+-> runs/activity/eval
+
+=== summary ===
+test clips: 34   accuracy: 0.941   macro-F1: 0.644   (boundary-merged macro-F1: 0.644)
+  normal   P=1.00 R=1.00 F1=1.00 n=18
+  wide     P=1.00 R=0.88 F1=0.93 n=16
+  six      P=0.00 R=0.00 F1=0.00 n=0

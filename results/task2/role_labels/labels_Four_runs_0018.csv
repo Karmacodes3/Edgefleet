@@ -1,0 +1,17 @@
+video,track_id,image,pred_role,pred_sub_role,true_role
+Four_runs_0018.mp4,1,Four_runs_0018_track1.jpg,non_striker,,non_striker
+Four_runs_0018.mp4,2,Four_runs_0018_track2.jpg,umpire,,umpire
+Four_runs_0018.mp4,3,Four_runs_0018_track3.jpg,striker,,striker
+Four_runs_0018.mp4,4,Four_runs_0018_track4.jpg,other,bowler,other
+Four_runs_0018.mp4,5,Four_runs_0018_track5.jpg,wicketkeeper,,wicketkeeper
+Four_runs_0018.mp4,72,Four_runs_0018_track72.jpg,other,unassigned,other
+Four_runs_0018.mp4,82,Four_runs_0018_track82.jpg,other,unassigned,other
+Four_runs_0018.mp4,122,Four_runs_0018_track122.jpg,other,unassigned,other
+Four_runs_0018.mp4,126,Four_runs_0018_track126.jpg,other,unassigned,other
+Four_runs_0018.mp4,127,Four_runs_0018_track127.jpg,other,unassigned,other
+Four_runs_0018.mp4,159,Four_runs_0018_track159.jpg,other,unassigned,other
+Four_runs_0018.mp4,172,Four_runs_0018_track172.jpg,other,unassigned,other
+Four_runs_0018.mp4,175,Four_runs_0018_track175.jpg,other,unassigned,other
+Four_runs_0018.mp4,204,Four_runs_0018_track204.jpg,other,unassigned,other
+Four_runs_0018.mp4,212,Four_runs_0018_track212.jpg,other,unassigned,other
+Four_runs_0018.mp4,213,Four_runs_0018_track213.jpg,other,unassigned,other

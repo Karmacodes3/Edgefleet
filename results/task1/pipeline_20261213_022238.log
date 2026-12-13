@@ -1,0 +1,15 @@
+
+=== [02:22:38] index videos in /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/datasets ===
+161 videos indexed; per class:
+     21 normal folder:test
+     66 normal folder:train
+     12 wide folder:test
+     62 wide folder:train
+split mode: regroup
+
+=== [02:22:38] normalise local clips ===
+Traceback (most recent call last):
+  File "/mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/scripts/fetch_clips.py", line 30, in <module>
+    import pandas as pd  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'pandas'

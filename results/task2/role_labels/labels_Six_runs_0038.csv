@@ -1,0 +1,7 @@
+video,track_id,image,pred_role,pred_sub_role,true_role
+Six_runs_0038.mp4,1,Six_runs_0038_track1.jpg,other,bowler,other
+Six_runs_0038.mp4,2,Six_runs_0038_track2.jpg,umpire,,umpire
+Six_runs_0038.mp4,3,Six_runs_0038_track3.jpg,wicketkeeper,,wicketkeeper
+Six_runs_0038.mp4,4,Six_runs_0038_track4.jpg,non_striker,,non_striker
+Six_runs_0038.mp4,5,Six_runs_0038_track5.jpg,striker,,striker
+Six_runs_0038.mp4,13,Six_runs_0038_track13.jpg,non_striker,,non_striker

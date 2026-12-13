@@ -1,0 +1,23 @@
+{
+  "weights": "/mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/runs/role_detector/train/weights/best.pt",
+  "val": {
+    "mAP50": 0.5644,
+    "mAP50_95": 0.2373,
+    "per_class_mAP50_95": {
+      "Batsman": 0.262,
+      "Bowler": 0.0966,
+      "Umpire": 0.3644,
+      "Wicketkeeper": 0.2263
+    }
+  },
+  "test": {
+    "mAP50": 0.3924,
+    "mAP50_95": 0.1464,
+    "per_class_mAP50_95": {
+      "Batsman": 0.1125,
+      "Bowler": 0.1342,
+      "Umpire": 0.0996,
+      "Wicketkeeper": 0.2391
+    }
+  }
+}

@@ -1,0 +1,8 @@
+video,track_id,image,pred_role,pred_sub_role,true_role
+Four_runs_0102.mp4,1,Four_runs_0102_track1.jpg,other,fielder,other
+Four_runs_0102.mp4,4,Four_runs_0102_track4.jpg,non_striker,,non_striker
+Four_runs_0102.mp4,5,Four_runs_0102_track5.jpg,other,fielder,other
+Four_runs_0102.mp4,6,Four_runs_0102_track6.jpg,umpire,,umpire
+Four_runs_0102.mp4,7,Four_runs_0102_track7.jpg,wicketkeeper,,wicketkeeper
+Four_runs_0102.mp4,8,Four_runs_0102_track8.jpg,other,bowler,other
+Four_runs_0102.mp4,9,Four_runs_0102_track9.jpg,striker,,striker

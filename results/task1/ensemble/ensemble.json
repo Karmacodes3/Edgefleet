@@ -1,0 +1,70 @@
+{
+  "final_rule": "average_calibrated",
+  "temperature_tcn": 0.7133940705730281,
+  "temperature_cnn3d": 0.7505521117208908,
+  "tcn_ckpt": "/mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/runs/final_v4/best.pt",
+  "cnn3d_ckpt": "/mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/runs/final_v4/r2plus1d/best.pt",
+  "test_agreement": 0.8384615384615385,
+  "results": {
+    "tcn": {
+      "val": {
+        "accuracy": 0.9148936170212766,
+        "macro_f1": 0.9282381281269478,
+        "nll": 0.32438069581985474
+      },
+      "test": {
+        "accuracy": 0.8461538461538461,
+        "macro_f1": 0.8480700848392382,
+        "nll": 0.44673848152160645
+      }
+    },
+    "cnn3d": {
+      "val": {
+        "accuracy": 0.8723404255319149,
+        "macro_f1": 0.876817389927146,
+        "nll": 0.4514435827732086
+      },
+      "test": {
+        "accuracy": 0.8153846153846154,
+        "macro_f1": 0.8034736495362681,
+        "nll": 0.48287829756736755
+      }
+    },
+    "max_conf_raw": {
+      "val": {
+        "accuracy": 0.925531914893617,
+        "macro_f1": 0.9300700175043761,
+        "nll": 0.3130436837673187
+      },
+      "test": {
+        "accuracy": 0.8846153846153846,
+        "macro_f1": 0.8876995400432901,
+        "nll": 0.3899592459201813
+      }
+    },
+    "max_conf_calibrated": {
+      "val": {
+        "accuracy": 0.925531914893617,
+        "macro_f1": 0.9300700175043761,
+        "nll": 0.3095288872718811
+      },
+      "test": {
+        "accuracy": 0.8846153846153846,
+        "macro_f1": 0.8876995400432901,
+        "nll": 0.400125116109848
+      }
+    },
+    "average_calibrated": {
+      "val": {
+        "accuracy": 0.9148936170212766,
+        "macro_f1": 0.9220526211736796,
+        "nll": 0.2794092297554016
+      },
+      "test": {
+        "accuracy": 0.8769230769230769,
+        "macro_f1": 0.8776401892680963,
+        "nll": 0.38487759232521057
+      }
+    }
+  }
+}

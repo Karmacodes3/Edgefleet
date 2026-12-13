@@ -1,0 +1,8 @@
+video,track_id,image,pred_role,pred_sub_role,true_role
+Others_0040.mp4,1,Others_0040_track1.jpg,other,bowler,other
+Others_0040.mp4,2,Others_0040_track2.jpg,umpire,,umpire
+Others_0040.mp4,3,Others_0040_track3.jpg,wicketkeeper,,wicketkeeper
+Others_0040.mp4,4,Others_0040_track4.jpg,striker,,striker
+Others_0040.mp4,5,Others_0040_track5.jpg,non_striker,,non_striker
+Others_0040.mp4,22,Others_0040_track22.jpg,other,unassigned,other
+Others_0040.mp4,23,Others_0040_track23.jpg,other,unassigned,striker

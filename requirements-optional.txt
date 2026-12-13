@@ -1,0 +1,2 @@
+# Optional: --pose mediapipe in scripts/infer_rules.py (installed best-effort)
+mediapipe>=0.10.14

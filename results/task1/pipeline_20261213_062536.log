@@ -1,0 +1,214 @@
+
+=== [06:25:36] index videos in /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/../datasets ===
+219 videos indexed; per class:
+      7 four folder:test
+     19 four folder:train
+     21 normal folder:test
+     66 normal folder:train
+      8 six folder:test
+     24 six folder:train
+     12 wide folder:test
+     62 wide folder:train
+split mode: regroup
+
+=== [06:25:37] normalise local clips ===
+[ok]   loc_four_test_bnd_08_four four
+[ok]   loc_four_test_bnd_09_four four
+[ok]   loc_four_test_bnd_10_four four
+[ok]   loc_four_test_bnd_11_four four
+[ok]   loc_four_test_bnd_25_four four
+[ok]   loc_four_test_bnd_26_four four
+[ok]   loc_four_test_bnd_27_four four
+[ok]   loc_six_test_six_30_eng_sl_odi six
+[ok]   loc_six_test_six_34_nz_eng_test six
+[ok]   loc_six_test_six_35_eng_nz_wt20 six
+[ok]   loc_six_test_six_36_sl_eng_odi six
+[ok]   loc_six_test_six_37_eng_sl_odi six
+[ok]   loc_six_test_six_38_eng_ind_t20 six
+[ok]   loc_six_test_six_39_pak_eng_test six
+[ok]   loc_six_test_six_40_ind_eng_t20 six
+[ok]   loc_four_train_bnd_01_four four
+[ok]   loc_four_train_bnd_02_four four
+[ok]   loc_four_train_bnd_03_four four
+[ok]   loc_four_train_bnd_04_four four
+[ok]   loc_four_train_bnd_05_four four
+[ok]   loc_four_train_bnd_06_four four
+[ok]   loc_four_train_bnd_07_four four
+[ok]   loc_four_train_bnd_12_four four
+[ok]   loc_four_train_bnd_13_four four
+[ok]   loc_four_train_bnd_14_four four
+[ok]   loc_four_train_bnd_16_four four
+[ok]   loc_four_train_bnd_17_four four
+[ok]   loc_four_train_bnd_18_four four
+[ok]   loc_four_train_bnd_19_four four
+[ok]   loc_four_train_bnd_20_four four
+[ok]   loc_four_train_bnd_21_four four
+[ok]   loc_four_train_bnd_22_four four
+[ok]   loc_four_train_bnd_23_four four
+[ok]   loc_four_train_bnd_24_four four
+[ok]   loc_six_train_bnd_15_six six
+[ok]   loc_six_train_six_01_eng_nz_test six
+[ok]   loc_six_train_six_02_ind_eng_odi six
+[ok]   loc_six_train_six_03_eng_nz_test six
+[ok]   loc_six_train_six_04_ind_eng_odi six
+[ok]   loc_six_train_six_05_ind_eng_t20 six
+[ok]   loc_six_train_six_06_eng_ind_odi six
+[ok]   loc_six_train_six_07_ind_eng_odi six
+[ok]   loc_six_train_six_08_nz_eng_test six
+[ok]   loc_six_train_six_12_eng_ire_wodi six
+[ok]   loc_six_train_six_13_eng_ind_wt20 six
+[ok]   loc_six_train_six_14_eng_pak_test six
+[ok]   loc_six_train_six_15_ind_eng_odi six
+[ok]   loc_six_train_six_16_ind_eng_wtest six
+[ok]   loc_six_train_six_17_ire_eng_wodi six
+[ok]   loc_six_train_six_18_nz_eng_wt20 six
+[ok]   loc_six_train_six_19_eng_ind_wt20 six
+[ok]   loc_six_train_six_23_eng_nz_wt20 six
+[ok]   loc_six_train_six_24_eng_ind_wtest six
+[ok]   loc_six_train_six_25_sl_eng_odi six
+[ok]   loc_six_train_six_26_eng_pak_test six
+[ok]   loc_six_train_six_27_ire_eng_wodi six
+[ok]   loc_six_train_six_28_eng_ind_odi six
+[ok]   loc_six_train_six_29_pak_eng_test six
+
+219 clips in data/manifest_local.csv; 0 failed
+label
+normal    87
+wide      74
+six       32
+four      26
+manifests: data/manifest_local.csv
+
+=== [06:27:13] extract clip features ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 6438.46it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clips:   0%|          | 0/219 [00:00<?, ?it/s]clips:   6%|▌         | 13/219 [00:00<00:01, 127.06it/s]clips:  12%|█▏        | 26/219 [00:00<00:01, 111.30it/s]clips:  17%|█▋        | 38/219 [00:22<02:30,  1.20it/s] clips:  18%|█▊        | 39/219 [00:23<02:29,  1.20it/s]clips:  21%|██        | 46/219 [00:31<02:39,  1.09it/s]clips:  23%|██▎       | 50/219 [00:34<02:30,  1.12it/s]clips:  27%|██▋       | 59/219 [00:34<01:25,  1.88it/s]clips:  83%|████████▎ | 181/219 [00:39<00:03, 10.24it/s]clips:  84%|████████▍ | 185/219 [00:43<00:04,  7.60it/s]clips:  86%|████████▌ | 188/219 [00:45<00:04,  6.37it/s]clips:  87%|████████▋ | 190/219 [00:47<00:05,  5.47it/s]clips:  88%|████████▊ | 192/219 [00:49<00:06,  4.44it/s]clips:  88%|████████▊ | 193/219 [00:50<00:06,  4.05it/s]clips:  89%|████████▊ | 194/219 [00:51<00:06,  3.63it/s]clips:  89%|████████▉ | 195/219 [00:52<00:07,  3.24it/s]clips:  89%|████████▉ | 196/219 [00:53<00:08,  2.74it/s]clips:  90%|████████▉ | 197/219 [00:53<00:09,  2.43it/s]clips:  93%|█████████▎| 204/219 [00:59<00:09,  1.65it/s]clips: 100%|██████████| 219/219 [00:58<00:00,  3.72it/s]
+features in data/features/clip ({'backbone': 'clip', 'crops': ['full', 'center', 'batting'], 'dim': 1536, 'pretrained': True, 'fps': 5.0})
+
+=== [06:28:27] train ===
+clips per split / class:
+split   test  train  val
+label                   
+four       6     16    4
+normal    19     54   14
+six        7     20    5
+wide      16     46   12
+training classes: ['normal', 'wide', 'four', 'six'] | class weights: [0.63, 0.74, 2.12, 1.7]
+{'epoch': 1, 'train_loss': 1.552, 'train_eval_acc': 0.4853, 'train_eval_loss': 1.163, 'val_acc': 0.4571, 'val_macro_f1': 0.383, 'val_loss': 1.1178}
+{'epoch': 5, 'train_loss': 0.6598, 'train_eval_acc': 0.9926, 'train_eval_loss': 0.1541, 'val_acc': 0.9714, 'val_macro_f1': 0.9805, 'val_loss': 0.1562}
+{'epoch': 10, 'train_loss': 0.4884, 'train_eval_acc': 0.9853, 'train_eval_loss': 0.2644, 'val_acc': 0.9429, 'val_macro_f1': 0.9308, 'val_loss': 0.2618}
+{'epoch': 15, 'train_loss': 0.4226, 'train_eval_acc': 1.0, 'train_eval_loss': 0.1403, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.1491}
+{'epoch': 20, 'train_loss': 0.3776, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0688, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0685}
+{'epoch': 25, 'train_loss': 0.3785, 'train_eval_acc': 1.0, 'train_eval_loss': 0.1109, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.1195}
+early stop at epoch 28
+best epoch 8 -> runs/all_classes/best.pt
+pooled-feature logistic-regression baseline: {'val': {'acc': 1.0, 'macro_f1': 1.0}, 'test': {'acc': 1.0, 'macro_f1': 1.0}}
+
+=== [06:29:17] evaluate on held-out test split ===
+              precision    recall  f1-score   support
+
+      normal       1.00      1.00      1.00        19
+        wide       1.00      1.00      1.00        16
+        four       1.00      1.00      1.00         6
+         six       1.00      1.00      1.00         7
+
+    accuracy                           1.00        48
+   macro avg       1.00      1.00      1.00        48
+weighted avg       1.00      1.00      1.00        48
+
+accuracy 1.000  macro-F1 1.000  | boundary-merged macro-F1 1.000
+-> runs/all_classes/eval
+learning curves: runs/all_classes/learning_curves.png
+
+=== [06:29:42] 3D CNN comparison: fine-tune R(2+1)D-18 on the same split ===
+device: cuda
+using the split from runs/all_classes/splits.csv
+split   test  train  val
+label                   
+four       6     16    4
+normal    19     54   14
+six        7     20    5
+wide      16     46   12
+caching clips (once):   0%|          | 0/219 [00:00<?, ?it/s]caching clips (once):   0%|          | 1/219 [00:00<00:59,  3.64it/s]caching clips (once):   1%|          | 2/219 [00:00<01:09,  3.14it/s]caching clips (once):   1%|▏         | 3/219 [00:00<01:10,  3.08it/s]caching clips (once):   2%|▏         | 4/219 [00:01<01:09,  3.11it/s]caching clips (once):   9%|▉         | 20/219 [00:06<01:01,  3.24it/s]caching clips (once):  17%|█▋        | 38/219 [00:16<01:23,  2.16it/s]caching clips (once):  18%|█▊        | 39/219 [00:17<01:24,  2.12it/s]caching clips (once):  18%|█▊        | 40/219 [00:17<01:26,  2.06it/s]caching clips (once):  19%|█▊        | 41/219 [00:19<01:40,  1.78it/s]caching clips (once):  19%|█▉        | 42/219 [00:20<01:45,  1.69it/s]caching clips (once):  20%|█▉        | 43/219 [00:21<01:59,  1.47it/s]caching clips (once):  20%|██        | 44/219 [00:22<02:01,  1.45it/s]caching clips (once):  21%|██        | 45/219 [00:22<02:04,  1.40it/s]caching clips (once):  21%|██        | 46/219 [00:24<02:31,  1.14it/s]caching clips (once):  21%|██▏       | 47/219 [00:25<02:51,  1.00it/s]caching clips (once):  22%|██▏       | 48/219 [00:27<03:11,  1.12s/it]caching clips (once):  22%|██▏       | 49/219 [00:27<02:29,  1.13it/s]caching clips (once):  23%|██▎       | 50/219 [00:27<01:59,  1.42it/s]caching clips (once):  23%|██▎       | 51/219 [00:28<01:34,  1.77it/s]caching clips (once):  24%|██▎       | 52/219 [00:28<01:17,  2.15it/s]caching clips (once):  24%|██▍       | 53/219 [00:28<01:05,  2.54it/s]caching clips (once):  25%|██▍       | 54/219 [00:28<00:58,  2.82it/s]caching clips (once):  25%|██▌       | 55/219 [00:28<00:51,  3.16it/s]caching clips (once):  26%|██▌       | 56/219 [00:29<00:46,  3.51it/s]caching clips (once):  26%|██▌       | 57/219 [00:29<00:41,  3.89it/s]caching clips (once):  26%|██▋       | 58/219 [00:29<00:40,  3.97it/s]caching clips (once):  27%|██▋       | 59/219 [00:29<00:42,  3.78it/s]caching clips (once):  27%|██▋       | 60/219 [00:30<00:43,  3.64it/s]caching clips (once):  28%|██▊       | 61/219 [00:30<00:42,  3.73it/s]caching clips (once):  28%|██▊       | 62/219 [00:30<00:41,  3.81it/s]caching clips (once):  29%|██▉       | 63/219 [00:30<00:40,  3.85it/s]caching clips (once):  29%|██▉       | 64/219 [00:31<00:37,  4.10it/s]caching clips (once):  30%|██▉       | 65/219 [00:31<00:37,  4.08it/s]caching clips (once):  42%|████▏     | 91/219 [00:36<00:24,  5.29it/s]caching clips (once):  42%|████▏     | 92/219 [00:36<00:23,  5.34it/s]caching clips (once):  42%|████▏     | 93/219 [00:36<00:23,  5.34it/s]caching clips (once):  53%|█████▎    | 115/219 [00:41<00:21,  4.84it/s]caching clips (once):  53%|█████▎    | 116/219 [00:41<00:21,  4.90it/s]caching clips (once):  63%|██████▎   | 137/219 [00:46<00:18,  4.50it/s]caching clips (once):  63%|██████▎   | 138/219 [00:46<00:18,  4.47it/s]caching clips (once):  63%|██████▎   | 139/219 [00:46<00:17,  4.46it/s]caching clips (once):  64%|██████▍   | 140/219 [00:47<00:17,  4.47it/s]caching clips (once):  64%|██████▍   | 141/219 [00:47<00:17,  4.56it/s]caching clips (once):  65%|██████▍   | 142/219 [00:47<00:16,  4.73it/s]caching clips (once):  65%|██████▌   | 143/219 [00:47<00:16,  4.73it/s]caching clips (once):  66%|██████▌   | 144/219 [00:47<00:17,  4.30it/s]caching clips (once):  66%|██████▌   | 145/219 [00:48<00:18,  4.02it/s]caching clips (once):  67%|██████▋   | 146/219 [00:48<00:19,  3.74it/s]caching clips (once):  67%|██████▋   | 147/219 [00:48<00:20,  3.49it/s]caching clips (once):  68%|██████▊   | 148/219 [00:49<00:20,  3.54it/s]caching clips (once):  68%|██████▊   | 149/219 [00:49<00:24,  2.85it/s]caching clips (once):  68%|██████▊   | 150/219 [00:50<00:26,  2.62it/s]caching clips (once):  69%|██████▉   | 151/219 [00:50<00:23,  2.85it/s]caching clips (once):  69%|██████▉   | 152/219 [00:50<00:21,  3.07it/s]caching clips (once):  70%|██████▉   | 153/219 [00:51<00:22,  2.87it/s]caching clips (once):  70%|███████   | 154/219 [00:51<00:23,  2.73it/s]caching clips (once):  71%|███████   | 155/219 [00:51<00:21,  2.93it/s]caching clips (once):  71%|███████   | 156/219 [00:52<00:20,  3.01it/s]caching clips (once):  72%|███████▏  | 157/219 [00:52<00:17,  3.62it/s]caching clips (once):  72%|███████▏  | 158/219 [00:52<00:15,  3.88it/s]caching clips (once):  73%|███████▎  | 159/219 [00:52<00:14,  4.06it/s]caching clips (once):  73%|███████▎  | 160/219 [00:52<00:13,  4.29it/s]caching clips (once):  74%|███████▎  | 161/219 [00:53<00:13,  4.20it/s]caching clips (once):  74%|███████▍  | 162/219 [00:53<00:14,  3.93it/s]caching clips (once):  74%|███████▍  | 163/219 [00:53<00:13,  4.29it/s]caching clips (once):  75%|███████▍  | 164/219 [00:53<00:11,  4.61it/s]caching clips (once):  75%|███████▌  | 165/219 [00:54<00:13,  4.13it/s]caching clips (once):  76%|███████▌  | 166/219 [00:54<00:13,  3.95it/s]caching clips (once):  76%|███████▋  | 167/219 [00:54<00:13,  3.79it/s]caching clips (once):  77%|███████▋  | 168/219 [00:55<00:14,  3.55it/s]caching clips (once):  77%|███████▋  | 169/219 [00:55<00:15,  3.25it/s]caching clips (once):  78%|███████▊  | 170/219 [00:55<00:15,  3.07it/s]caching clips (once):  78%|███████▊  | 171/219 [00:56<00:15,  3.16it/s]caching clips (once):  79%|███████▊  | 172/219 [00:56<00:15,  3.11it/s]caching clips (once):  79%|███████▉  | 173/219 [00:56<00:15,  2.97it/s]caching clips (once):  79%|███████▉  | 174/219 [00:57<00:15,  2.95it/s]caching clips (once):  80%|███████▉  | 175/219 [00:57<00:14,  3.03it/s]caching clips (once):  80%|████████  | 176/219 [00:57<00:13,  3.24it/s]caching clips (once):  81%|████████  | 177/219 [00:58<00:15,  2.69it/s]caching clips (once):  81%|████████▏ | 178/219 [00:58<00:15,  2.63it/s]caching clips (once):  82%|████████▏ | 179/219 [00:59<00:19,  2.10it/s]caching clips (once):  82%|████████▏ | 180/219 [01:00<00:24,  1.62it/s]caching clips (once):  83%|████████▎ | 181/219 [01:00<00:22,  1.69it/s]caching clips (once):  83%|████████▎ | 182/219 [01:01<00:22,  1.68it/s]caching clips (once):  87%|████████▋ | 190/219 [01:07<00:19,  1.47it/s]caching clips (once):  87%|████████▋ | 191/219 [01:08<00:20,  1.40it/s]caching clips (once):  88%|████████▊ | 192/219 [01:08<00:19,  1.42it/s]caching clips (once):  89%|████████▉ | 196/219 [01:11<00:15,  1.48it/s]caching clips (once):  90%|████████▉ | 197/219 [01:11<00:15,  1.45it/s]caching clips (once):  90%|█████████ | 198/219 [01:13<00:15,  1.32it/s]caching clips (once):  92%|█████████▏| 202/219 [01:16<00:14,  1.21it/s]caching clips (once):  95%|█████████▍| 207/219 [01:21<00:10,  1.13it/s]caching clips (once):  95%|█████████▍| 208/219 [01:22<00:09,  1.11it/s]caching clips (once):  95%|█████████▌| 209/219 [01:23<00:09,  1.06it/s]caching clips (once):  96%|█████████▌| 210/219 [01:24<00:08,  1.11it/s]caching clips (once):  96%|█████████▋| 211/219 [01:25<00:07,  1.01it/s]caching clips (once):  97%|█████████▋| 212/219 [01:26<00:06,  1.02it/s]caching clips (once):  97%|█████████▋| 213/219 [01:27<00:05,  1.09it/s]caching clips (once):  98%|█████████▊| 214/219 [01:28<00:04,  1.01it/s]caching clips (once):  98%|█████████▊| 215/219 [01:29<00:03,  1.01it/s]caching clips (once):  99%|█████████▊| 216/219 [01:30<00:03,  1.00s/it]caching clips (once):  99%|█████████▉| 217/219 [01:31<00:01,  1.05it/s]caching clips (once): 100%|█████████▉| 218/219 [01:32<00:01,  1.07s/it]caching clips (once): 100%|██████████| 219/219 [01:33<00:00,  1.09s/it]caching clips (once): 100%|██████████| 219/219 [01:33<00:00,  2.33it/s]
+Downloading: "https://download.pytorch.org/models/r2plus1d_18-91a641e6.pth" to /home/rohan/.cache/torch/hub/checkpoints/r2plus1d_18-91a641e6.pth
+  0%|          | 0.00/120M [00:00<?, ?B/s]  0%|          | 128k/120M [00:01<22:59, 91.3kB/s]  0%|          | 256k/120M [00:01<12:24, 169kB/s]   0%|          | 384k/120M [00:02<11:24, 184kB/s]  0%|          | 512k/120M [00:02<08:55, 234kB/s]  1%|          | 640k/120M [00:03<09:00, 232kB/s]  1%|          | 768k/120M [00:03<09:30, 220kB/s]  1%|          | 896k/120M [00:04<08:44, 239kB/s]  1%|          | 1.00M/120M [00:04<08:14, 253kB/s]  1%|          | 1.12M/120M [00:05<07:56, 263kB/s]  1%|          | 1.25M/120M [00:05<07:46, 268kB/s]  1%|          | 1.38M/120M [00:06<08:23, 248kB/s]  1%|          | 1.50M/120M [00:06<07:08, 291kB/s]  1%|▏         | 1.62M/120M [00:07<08:04, 257kB/s]  1%|▏         | 1.75M/120M [00:07<07:51, 263kB/s]  2%|▏         | 1.88M/120M [00:08<07:12, 287kB/s]  2%|▏         | 2.00M/120M [00:08<08:06, 255kB/s]  2%|▏         | 2.12M/120M [00:08<06:29, 319kB/s]  2%|▏         | 2.25M/120M [00:09<05:49, 355kB/s]  2%|▏         | 2.38M/120M [00:09<07:00, 294kB/s]  2%|▏         | 2.50M/120M [00:10<08:22, 246kB/s]  2%|▏         | 2.75M/120M [00:10<05:27, 377kB/s]  2%|▏         | 2.88M/120M [00:11<07:12, 285kB/s]  2%|▏         | 3.00M/120M [00:12<07:00, 293kB/s]  3%|▎         | 3.25M/120M [00:12<05:46, 355kB/s]  3%|▎         | 3.38M/120M [00:13<06:06, 334kB/s]  3%|▎         | 3.50M/120M [00:13<05:58, 341kB/s]  3%|▎         | 3.62M/120M [00:13<06:07, 333kB/s]  3%|▎         | 3.75M/120M [00:14<05:29, 371kB/s]  3%|▎         | 3.88M/120M [00:14<05:28, 371kB/s]  3%|▎         | 4.00M/120M [00:15<06:26, 315kB/s]  4%|▎         | 4.25M/120M [00:15<05:46, 351kB/s]  4%|▎         | 4.38M/120M [00:15<05:06, 396kB/s]  4%|▎         | 4.50M/120M [00:16<05:26, 372kB/s]  4%|▍         | 4.62M/120M [00:16<05:37, 359kB/s]  4%|▍         | 4.75M/120M [00:16<04:58, 406kB/s]  4%|▍         | 4.88M/120M [00:17<04:36, 437kB/s]  4%|▍         | 5.00M/120M [00:17<06:19, 319kB/s]  4%|▍         | 5.12M/120M [00:17<05:13, 386kB/s]  4%|▍         | 5.25M/120M [00:18<07:12, 279kB/s]  4%|▍         | 5.38M/120M [00:19<06:27, 311kB/s]  5%|▍         | 5.50M/120M [00:19<06:00, 334kB/s]  5%|▍         | 5.75M/120M [00:20<07:11, 278kB/s]  5%|▍         | 5.88M/120M [00:22<11:05, 180kB/s]  5%|▌         | 6.25M/120M [00:22<06:52, 290kB/s]  5%|▌         | 6.50M/120M [00:22<05:24, 368kB/s]  6%|▌         | 6.75M/120M [00:23<05:23, 368kB/s]  6%|▌         | 6.88M/120M [00:24<05:38, 351kB/s]  6%|▌         | 7.00M/120M [00:24<06:14, 317kB/s]  6%|▌         | 7.12M/120M [00:25<06:10, 320kB/s]  6%|▌         | 7.25M/120M [00:25<06:32, 302kB/s]  6%|▌         | 7.38M/120M [00:26<06:43, 293kB/s]  6%|▌         | 7.50M/120M [00:26<06:46, 291kB/s]  6%|▋         | 7.62M/120M [00:26<06:35, 299kB/s]  6%|▋         | 7.75M/120M [00:27<07:45, 253kB/s]  7%|▋         | 7.88M/120M [00:27<05:57, 330kB/s]  7%|▋         | 8.00M/120M [00:28<06:24, 306kB/s]  7%|▋         | 8.12M/120M [00:28<06:21, 308kB/s]  7%|▋         | 8.25M/120M [00:28<05:47, 338kB/s]  7%|▋         | 8.38M/120M [00:29<06:37, 295kB/s]  7%|▋         | 8.50M/120M [00:30<06:48, 287kB/s]  7%|▋         | 8.62M/120M [00:30<06:54, 282kB/s]  7%|▋         | 8.75M/120M [00:31<07:34, 257kB/s]  7%|▋         | 8.88M/120M [00:31<07:34, 257kB/s]  7%|▋         | 9.00M/120M [00:32<07:40, 254kB/s]  8%|▊         | 9.12M/120M [00:32<06:46, 287kB/s]  8%|▊         | 9.25M/120M [00:33<07:15, 267kB/s]  8%|▊         | 9.38M/120M [00:33<07:17, 266kB/s]  8%|▊         | 9.50M/120M [00:34<07:15, 267kB/s]  8%|▊         | 9.62M/120M [00:34<06:08, 315kB/s]  8%|▊         | 9.75M/120M [00:34<06:39, 290kB/s]  8%|▊         | 9.88M/120M [00:35<07:07, 271kB/s]  8%|▊         | 10.0M/120M [00:35<05:54, 326kB/s]  8%|▊         | 10.1M/120M [00:36<06:29, 296kB/s]  9%|▊         | 10.2M/120M [00:36<05:08, 374kB/s]  9%|▊         | 10.4M/120M [00:36<06:18, 305kB/s]  9%|▊         | 10.5M/120M [00:37<05:58, 321kB/s]  9%|▉         | 10.6M/120M [00:37<05:55, 324kB/s]  9%|▉         | 10.8M/120M [00:37<04:57, 386kB/s]  9%|▉         | 10.9M/120M [00:38<05:13, 366kB/s]  9%|▉         | 11.0M/120M [00:38<05:55, 323kB/s]  9%|▉         | 11.1M/120M [00:39<05:32, 345kB/s]  9%|▉         | 11.2M/120M [00:39<05:16, 361kB/s]  9%|▉         | 11.4M/120M [00:40<06:30, 293kB/s] 10%|▉         | 11.5M/120M [00:40<05:56, 320kB/s] 10%|▉         | 11.8M/120M [00:41<06:29, 292kB/s] 10%|▉         | 12.0M/120M [00:41<05:40, 334kB/s] 10%|█         | 12.1M/120M [00:42<06:36, 286kB/s] 10%|█         | 12.2M/120M [00:43<06:27, 292kB/s] 10%|█         | 12.4M/120M [00:43<06:19, 298kB/s] 10%|█         | 12.5M/120M [00:44<07:37, 247kB/s] 10%|█         | 12.6M/120M [00:45<08:43, 216kB/s] 11%|█▏        | 13.6M/120M [00:49<08:31, 219kB/s] 13%|█▎        | 15.8M/120M [00:54<05:28, 334kB/s] 13%|█▎        | 15.9M/120M [00:55<05:24, 338kB/s] 13%|█▎        | 16.0M/120M [00:55<05:08, 355kB/s] 13%|█▎        | 16.1M/120M [00:55<04:58, 366kB/s] 14%|█▎        | 16.2M/120M [00:56<05:01, 362kB/s] 14%|█▎        | 16.4M/120M [00:56<04:30, 403kB/s] 14%|█▎        | 16.5M/120M [00:56<04:14, 428kB/s] 14%|█▍        | 16.6M/120M [00:56<04:37, 392kB/s] 14%|█▍        | 16.9M/120M [00:57<03:42, 486kB/s] 14%|█▍        | 17.0M/120M [00:57<03:46, 478kB/s] 14%|█▍        | 17.1M/120M [00:57<03:36, 500kB/s] 14%|█▍        | 17.2M/120M [00:57<03:26, 522kB/s] 14%|█▍        | 17.4M/120M [00:58<03:04, 585kB/s] 15%|█▍        | 17.5M/120M [00:58<03:18, 543kB/s] 15%|█▍        | 17.6M/120M [00:58<03:24, 526kB/s] 15%|█▍        | 17.9M/120M [00:58<02:40, 671kB/s] 15%|█▍        | 18.0M/120M [00:59<03:05, 578kB/s] 15%|█▌        | 18.1M/120M [00:59<03:18, 540kB/s] 15%|█▌        | 18.2M/120M [01:00<05:35, 319kB/s] 15%|█▌        | 18.4M/120M [01:01<08:14, 216kB/s] 15%|█▌        | 18.6M/120M [01:02<07:01, 253kB/s] 16%|█▌        | 18.9M/120M [01:02<05:11, 341kB/s] 16%|█▌        | 19.0M/120M [01:02<04:38, 381kB/s] 16%|█▌        | 19.4M/120M [01:03<03:02, 581kB/s] 16%|█▋        | 19.6M/120M [01:03<03:02, 579kB/s] 16%|█▋        | 19.8M/120M [01:03<03:09, 555kB/s] 17%|█▋        | 20.0M/120M [01:04<02:38, 665kB/s] 17%|█▋        | 20.1M/120M [01:04<03:06, 562kB/s] 17%|█▋        | 20.2M/120M [01:04<02:47, 628kB/s] 17%|█▋        | 20.4M/120M [01:04<03:05, 566kB/s] 17%|█▋        | 20.5M/120M [01:05<02:52, 608kB/s] 17%|█▋        | 20.6M/120M [01:05<02:49, 618kB/s] 17%|█▋        | 20.8M/120M [01:05<02:46, 625kB/s] 17%|█▋        | 20.9M/120M [01:05<03:13, 540kB/s] 17%|█▋        | 21.0M/120M [01:05<03:09, 549kB/s] 18%|█▊        | 21.2M/120M [01:06<02:48, 616kB/s] 18%|█▊        | 21.4M/120M [01:06<03:12, 538kB/s] 18%|█▊        | 21.6M/120M [01:06<02:39, 648kB/s] 18%|█▊        | 21.8M/120M [01:07<02:27, 699kB/s] 18%|█▊        | 21.9M/120M [01:07<02:30, 686kB/s] 18%|█▊        | 22.0M/120M [01:07<03:23, 506kB/s] 18%|█▊        | 22.1M/120M [01:07<03:03, 560kB/s] 18%|█▊        | 22.2M/120M [01:08<02:47, 615kB/s] 19%|█▊        | 22.4M/120M [01:08<02:24, 709kB/s] 19%|█▊        | 22.5M/120M [01:08<02:29, 688kB/s] 19%|█▉        | 22.8M/120M [01:09<03:11, 534kB/s] 19%|█▉        | 23.0M/120M [01:09<02:41, 633kB/s] 19%|█▉        | 23.4M/120M [01:09<02:19, 729kB/s] 20%|█▉        | 23.5M/120M [01:10<02:34, 657kB/s] 23%|██▎       | 27.4M/120M [01:14<01:56, 834kB/s] 27%|██▋       | 32.0M/120M [01:19<01:43, 896kB/s] 31%|███       | 36.9M/120M [01:25<01:32, 945kB/s] 35%|███▍      | 41.9M/120M [01:29<01:22, 1.00MB/s] 39%|███▉      | 46.8M/120M [01:35<01:17, 994kB/s]  47%|████▋     | 56.5M/120M [01:45<01:08, 983kB/s] 47%|████▋     | 57.0M/120M [01:45<01:05, 1.01MB/s] 48%|████▊     | 57.2M/120M [01:45<01:05, 1.00MB/s] 48%|████▊     | 57.5M/120M [01:47<01:16, 856kB/s]  49%|████▊     | 58.4M/120M [01:47<01:06, 973kB/s] 49%|████▉     | 59.0M/120M [01:47<00:59, 1.08MB/s] 49%|████▉     | 59.2M/120M [01:48<01:00, 1.05MB/s] 49%|████▉     | 59.5M/120M [01:48<01:00, 1.05MB/s] 50%|████▉     | 59.8M/120M [01:48<01:00, 1.05MB/s] 50%|████▉     | 60.1M/120M [01:48<00:56, 1.13MB/s] 50%|█████     | 60.4M/120M [01:49<00:55, 1.13MB/s] 50%|█████     | 60.6M/120M [01:49<00:54, 1.15MB/s] 51%|█████     | 60.9M/120M [01:49<01:03, 981kB/s]  51%|█████     | 61.2M/120M [01:49<00:48, 1.27MB/s] 51%|█████     | 61.5M/120M [01:50<00:55, 1.11MB/s] 51%|█████▏    | 61.8M/120M [01:50<00:48, 1.28MB/s] 52%|█████▏    | 62.0M/120M [01:50<00:53, 1.15MB/s] 52%|█████▏    | 62.2M/120M [01:50<00:51, 1.19MB/s] 52%|█████▏    | 62.6M/120M [01:51<00:40, 1.50MB/s] 52%|█████▏    | 62.9M/120M [01:51<00:46, 1.30MB/s] 52%|█████▏    | 63.1M/120M [01:51<00:44, 1.36MB/s] 53%|█████▎    | 63.4M/120M [01:51<00:44, 1.33MB/s] 53%|█████▎    | 63.8M/120M [01:51<00:45, 1.31MB/s] 53%|█████▎    | 64.2M/120M [01:52<00:42, 1.39MB/s] 54%|█████▎    | 64.5M/120M [01:52<00:39, 1.48MB/s] 54%|█████▍    | 64.8M/120M [01:52<00:45, 1.29MB/s] 54%|█████▍    | 65.0M/120M [01:53<00:48, 1.20MB/s] 54%|█████▍    | 65.4M/120M [01:53<00:38, 1.48MB/s] 55%|█████▍    | 65.6M/120M [01:53<00:39, 1.44MB/s] 55%|█████▍    | 65.9M/120M [01:53<00:47, 1.21MB/s] 55%|█████▌    | 66.2M/120M [01:53<00:37, 1.52MB/s] 55%|█████▌    | 66.5M/120M [01:53<00:34, 1.65MB/s] 55%|█████▌    | 66.8M/120M [01:54<00:37, 1.51MB/s] 56%|█████▌    | 67.0M/120M [01:54<00:38, 1.46MB/s] 56%|█████▌    | 67.4M/120M [01:54<00:36, 1.51MB/s] 56%|█████▌    | 67.6M/120M [01:54<00:33, 1.63MB/s] 56%|█████▋    | 67.9M/120M [01:55<00:41, 1.34MB/s] 57%|█████▋    | 68.2M/120M [01:55<00:46, 1.18MB/s] 57%|█████▋    | 68.9M/120M [01:56<00:47, 1.13MB/s] 57%|█████▋    | 69.0M/120M [01:56<00:48, 1.11MB/s] 57%|█████▋    | 69.1M/120M [01:56<00:54, 981kB/s]  58%|█████▊    | 69.5M/120M [01:56<00:46, 1.14MB/s] 58%|█████▊    | 69.6M/120M [01:57<01:11, 741kB/s]  58%|█████▊    | 70.0M/120M [01:57<00:52, 1.01MB/s] 58%|█████▊    | 70.2M/120M [01:57<00:44, 1.19MB/s] 59%|█████▊    | 70.5M/120M [01:57<00:44, 1.17MB/s] 59%|█████▉    | 71.1M/120M [01:57<00:28, 1.83MB/s] 59%|█████▉    | 71.4M/120M [01:58<00:38, 1.33MB/s] 60%|█████▉    | 71.6M/120M [01:58<00:40, 1.27MB/s] 60%|█████▉    | 71.9M/120M [01:58<00:38, 1.31MB/s] 60%|█████▉    | 72.1M/120M [01:58<00:39, 1.28MB/s] 61%|██████    | 72.9M/120M [01:59<00:23, 2.13MB/s] 61%|██████    | 73.1M/120M [01:59<00:23, 2.07MB/s] 61%|██████    | 73.4M/120M [01:59<00:25, 1.92MB/s] 61%|██████    | 73.6M/120M [01:59<00:26, 1.87MB/s] 61%|██████▏   | 73.9M/120M [01:59<00:24, 1.99MB/s] 62%|██████▏   | 74.1M/120M [01:59<00:24, 1.96MB/s] 62%|██████▏   | 74.4M/120M [01:59<00:28, 1.66MB/s] 66%|██████▌   | 79.1M/120M [02:04<00:40, 1.07MB/s] 66%|██████▌   | 79.4M/120M [02:05<00:39, 1.09MB/s] 71%|███████▏  | 86.0M/120M [02:09<00:27, 1.31MB/s] 72%|███████▏  | 86.4M/120M [02:10<00:26, 1.35MB/s] 72%|███████▏  | 86.6M/120M [02:10<00:27, 1.29MB/s] 72%|███████▏  | 86.9M/120M [02:10<00:26, 1.31MB/s] 73%|███████▎  | 87.4M/120M [02:10<00:25, 1.38MB/s] 73%|███████▎  | 87.6M/120M [02:11<00:25, 1.33MB/s] 73%|███████▎  | 87.9M/120M [02:11<00:24, 1.38MB/s] 73%|███████▎  | 88.2M/120M [02:11<00:22, 1.46MB/s] 74%|███████▎  | 88.5M/120M [02:11<00:26, 1.24MB/s] 74%|███████▍  | 88.8M/120M [02:11<00:24, 1.36MB/s] 74%|███████▍  | 89.0M/120M [02:12<00:22, 1.43MB/s] 74%|███████▍  | 89.4M/120M [02:12<00:21, 1.51MB/s] 74%|███████▍  | 89.6M/120M [02:12<00:23, 1.37MB/s] 75%|███████▍  | 89.9M/120M [02:12<00:22, 1.43MB/s] 75%|███████▍  | 90.1M/120M [02:12<00:23, 1.37MB/s] 75%|███████▌  | 90.4M/120M [02:13<00:25, 1.25MB/s] 75%|███████▌  | 90.8M/120M [02:13<00:28, 1.09MB/s] 76%|███████▌  | 91.2M/120M [02:13<00:19, 1.58MB/s] 76%|███████▌  | 91.5M/120M [02:14<00:24, 1.21MB/s] 77%|███████▋  | 92.1M/120M [02:14<00:22, 1.30MB/s] 77%|███████▋  | 92.4M/120M [02:15<00:44, 658kB/s]  78%|███████▊  | 94.2M/120M [02:15<00:14, 1.85MB/s] 79%|███████▊  | 94.8M/120M [02:17<00:27, 968kB/s]  79%|███████▉  | 95.1M/120M [02:17<00:28, 917kB/s] 79%|███████▉  | 95.4M/120M [02:19<00:40, 651kB/s] 80%|███████▉  | 96.1M/120M [02:19<00:27, 936kB/s] 80%|████████  | 96.5M/120M [02:19<00:25, 988kB/s] 80%|████████  | 96.8M/120M [02:19<00:25, 984kB/s] 81%|████████  | 97.0M/120M [02:20<00:27, 887kB/s] 81%|████████  | 97.1M/120M [02:20<00:26, 916kB/s] 81%|████████  | 97.2M/120M [02:20<00:25, 937kB/s] 81%|████████  | 97.4M/120M [02:20<00:28, 832kB/s] 81%|████████  | 97.6M/120M [02:20<00:25, 936kB/s] 81%|████████▏ | 97.9M/120M [02:21<00:22, 1.02MB/s] 81%|████████▏ | 98.0M/120M [02:21<00:24, 950kB/s]  82%|████████▏ | 98.2M/120M [02:21<00:26, 883kB/s] 82%|████████▏ | 98.8M/120M [02:21<00:17, 1.30MB/s] 82%|████████▏ | 99.2M/120M [02:22<00:22, 974kB/s]  83%|████████▎ | 99.5M/120M [02:22<00:20, 1.05MB/s] 83%|████████▎ | 99.8M/120M [02:23<00:32, 668kB/s]  83%|████████▎ | 99.9M/120M [02:23<00:34, 622kB/s] 83%|████████▎ | 100M/120M [02:24<00:26, 805kB/s]  84%|████████▎ | 100M/120M [02:24<00:25, 819kB/s] 84%|████████▍ | 101M/120M [02:24<00:23, 881kB/s] 84%|████████▍ | 101M/120M [02:25<00:23, 881kB/s] 84%|████████▍ | 101M/120M [02:25<00:18, 1.10MB/s] 87%|████████▋ | 105M/120M [02:30<00:19, 818kB/s]  90%|█████████ | 108M/120M [02:35<00:16, 760kB/s] 93%|█████████▎| 112M/120M [02:40<00:12, 732kB/s] 93%|█████████▎| 112M/120M [02:40<00:11, 752kB/s] 93%|█████████▎| 112M/120M [02:41<00:12, 682kB/s] 94%|█████████▍| 113M/120M [02:41<00:09, 773kB/s] 94%|█████████▍| 114M/120M [02:42<00:08, 809kB/s] 95%|█████████▍| 114M/120M [02:42<00:08, 809kB/s] 95%|█████████▍| 114M/120M [02:42<00:07, 862kB/s] 95%|█████████▌| 114M/120M [02:43<00:08, 767kB/s] 95%|█████████▌| 115M/120M [02:43<00:06, 853kB/s] 96%|█████████▌| 115M/120M [02:44<00:07, 758kB/s] 96%|█████████▌| 116M/120M [02:44<00:05, 860kB/s] 96%|█████████▌| 116M/120M [02:45<00:08, 579kB/s] 96%|█████████▌| 116M/120M [02:45<00:08, 592kB/s] 96%|█████████▋| 116M/120M [02:45<00:06, 721kB/s] 97%|█████████▋| 116M/120M [02:46<00:08, 547kB/s] 97%|█████████▋| 116M/120M [02:46<00:06, 645kB/s] 97%|█████████▋| 117M/120M [02:46<00:03, 965kB/s] 97%|█████████▋| 117M/120M [02:47<00:04, 745kB/s] 98%|█████████▊| 117M/120M [02:47<00:03, 886kB/s] 98%|█████████▊| 118M/120M [02:48<00:04, 670kB/s] 98%|█████████▊| 118M/120M [02:48<00:04, 622kB/s] 98%|█████████▊| 118M/120M [02:48<00:02, 911kB/s] 98%|█████████▊| 118M/120M [02:49<00:02, 932kB/s] 98%|█████████▊| 118M/120M [02:49<00:02, 698kB/s] 99%|█████████▊| 119M/120M [02:49<00:01, 847kB/s] 99%|█████████▉| 119M/120M [02:49<00:01, 834kB/s] 99%|█████████▉| 119M/120M [02:49<00:01, 873kB/s] 99%|█████████▉| 119M/120M [02:50<00:01, 766kB/s] 99%|█████████▉| 119M/120M [02:50<00:01, 762kB/s] 99%|█████████▉| 120M/120M [02:50<00:00, 883kB/s]100%|█████████▉| 120M/120M [02:50<00:00, 934kB/s]100%|█████████▉| 120M/120M [02:51<00:00, 1.11MB/s]100%|█████████▉| 120M/120M [02:51<00:00, 971kB/s] 100%|██████████| 120M/120M [02:51<00:00, 736kB/s]
+trainable parameters: 23,498,089 of 31,302,690
+{'epoch': 1, 'train_loss': 1.1625, 'train_eval_acc': 0.9853, 'train_eval_loss': 0.169, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.193}
+{'epoch': 2, 'train_loss': 0.5614, 'train_eval_acc': 0.9926, 'train_eval_loss': 0.0428, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.04}
+{'epoch': 3, 'train_loss': 0.5336, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0346, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0684}
+{'epoch': 4, 'train_loss': 0.5075, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0436, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0851}
+{'epoch': 5, 'train_loss': 0.4943, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0234, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0459}
+{'epoch': 6, 'train_loss': 0.4588, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0524, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0983}
+{'epoch': 7, 'train_loss': 0.4975, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0416, 'val_acc': 0.9714, 'val_macro_f1': 0.9416, 'val_loss': 0.0762}
+{'epoch': 8, 'train_loss': 0.4552, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0347, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.056}
+{'epoch': 9, 'train_loss': 0.4561, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0516, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0767}
+{'epoch': 10, 'train_loss': 0.5027, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0344, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0492}
+early stop at epoch 10
+best epoch 2 -> runs/all_classes/r2plus1d/best.pt
+
+R(2+1)D-18 test: accuracy 1.000  macro-F1 1.000  (n=48)
+CLIP+TCN   test: accuracy 1.000  macro-F1 1.000  (n=48)
+
+=== [06:36:15] 5-fold cross-validation by match group ===
+distinct groups per class: {'four': 26, 'normal': 57, 'six': 32, 'wide': 37}
+
+=== fold 1/5: train 131, val 44, test 44 clips ===
+fold 0: accuracy 1.000  macro-F1 1.000   (baseline acc 1.000)
+
+=== fold 2/5: train 131, val 44, test 44 clips ===
+fold 1: accuracy 1.000  macro-F1 1.000   (baseline acc 1.000)
+
+=== fold 3/5: train 131, val 44, test 44 clips ===
+fold 2: accuracy 0.977  macro-F1 0.955   (baseline acc 0.977)
+
+=== fold 4/5: train 132, val 43, test 44 clips ===
+fold 3: accuracy 1.000  macro-F1 1.000   (baseline acc 1.000)
+
+=== fold 5/5: train 132, val 44, test 43 clips ===
+fold 4: accuracy 1.000  macro-F1 1.000   (baseline acc 1.000)
+
+=== 5-fold cross-validation (grouped by match) ===
+  accuracy             0.995 +- 0.009   (min 0.977, max 1.000)
+  macro_f1             0.991 +- 0.018   (min 0.955, max 1.000)
+  baseline_accuracy    0.995 +- 0.009   (min 0.977, max 1.000)
+  baseline_macro_f1    0.991 +- 0.018   (min 0.955, max 1.000)
+  f1_normal            1.000 +- 0.000   (min 1.000, max 1.000)
+  f1_wide              1.000 +- 0.000   (min 1.000, max 1.000)
+  f1_four              0.982 +- 0.036   (min 0.909, max 1.000)
+  f1_six               0.982 +- 0.036   (min 0.909, max 1.000)
+-> runs/all_classes/cv/cv_summary.json
+
+=== summary ===
+test clips: 48   accuracy: 1.000   macro-F1: 1.000   (boundary-merged macro-F1: 1.000)
+  normal   P=1.00 R=1.00 F1=1.00 n=19
+  wide     P=1.00 R=1.00 F1=1.00 n=16
+  four     P=1.00 R=1.00 F1=1.00 n=6
+  six      P=1.00 R=1.00 F1=1.00 n=7

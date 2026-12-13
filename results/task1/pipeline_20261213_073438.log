@@ -1,0 +1,613 @@
+
+=== [07:34:38] index videos in /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/../datasets ===
+228 videos indexed; per class:
+      7 four folder:test
+     19 four folder:train
+     21 normal folder:test
+     66 normal folder:train
+      8 six folder:test
+     33 six folder:train
+     12 wide folder:test
+     62 wide folder:train
+WARNING: 6 clip groups appear in BOTH train and test folders (e.g. loc_eng_ind_t20 loc_eng_nz_wt20 loc_ind_eng_t20 ) - see data/leaky_groups.txt
+split mode: regroup
+
+=== [07:34:39] normalise local clips ===
+[ok]   loc_six_test_eng_ind_t20__six_38 six
+[ok]   loc_six_test_eng_nz_wt20__six_35 six
+[ok]   loc_six_test_eng_sl_odi__six_30 six
+[ok]   loc_six_test_eng_sl_odi__six_37 six
+[ok]   loc_six_test_ind_eng_t20__six_40 six
+[ok]   loc_six_test_nz_eng_test__six_34 six
+[ok]   loc_six_test_pak_eng_test__six_39 six
+[ok]   loc_six_test_sl_eng_odi__six_36 six
+[ok]   loc_six_train_eng_ind_odi__six_06 six
+[ok]   loc_six_train_eng_ind_odi__six_21 six
+[ok]   loc_six_train_eng_ind_odi__six_28 six
+[ok]   loc_six_train_eng_ind_t20__six_31 six
+[ok]   loc_six_train_eng_ind_t20__six_33 six
+[ok]   loc_six_train_eng_ind_wt20__six_13 six
+[ok]   loc_six_train_eng_ind_wt20__six_19 six
+[ok]   loc_six_train_eng_ind_wtest__six_24 six
+[ok]   loc_six_train_eng_ire_wodi__six_12 six
+[ok]   loc_six_train_eng_ire_wodi__six_22 six
+[ok]   loc_six_train_eng_nz_test__six_01 six
+[ok]   loc_six_train_eng_nz_test__six_03 six
+[ok]   loc_six_train_eng_nz_test__six_10 six
+[ok]   loc_six_train_eng_nz_wt20__six_23 six
+[ok]   loc_six_train_eng_pak_test__six_14 six
+[ok]   loc_six_train_eng_pak_test__six_26 six
+[ok]   loc_six_train_ind_eng_odi__six_02 six
+[ok]   loc_six_train_ind_eng_odi__six_04 six
+[ok]   loc_six_train_ind_eng_odi__six_07 six
+[ok]   loc_six_train_ind_eng_odi__six_15 six
+[ok]   loc_six_train_ind_eng_odi__six_32 six
+[ok]   loc_six_train_ind_eng_t20__six_05 six
+[ok]   loc_six_train_ind_eng_t20__six_11 six
+[ok]   loc_six_train_ind_eng_t20__six_20 six
+[ok]   loc_six_train_ind_eng_wtest__six_16 six
+[ok]   loc_six_train_ire_eng_wodi__six_17 six
+[ok]   loc_six_train_ire_eng_wodi__six_27 six
+[ok]   loc_six_train_nz_eng_test__six_08 six
+[ok]   loc_six_train_nz_eng_wt20__six_09 six
+[ok]   loc_six_train_nz_eng_wt20__six_18 six
+[ok]   loc_six_train_pak_eng_test__six_29 six
+[ok]   loc_six_train_sl_eng_odi__six_25 six
+
+228 clips in data/manifest_local.csv; 0 failed
+label
+normal    87
+wide      74
+six       41
+four      26
+manifests: data/manifest_local.csv
+
+=== [07:35:52] extract clip features ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 9953.38it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clips:   0%|          | 0/228 [00:00<?, ?it/s]clips:   3%|▎         | 7/228 [00:00<00:03, 69.01it/s]clips:   7%|▋         | 15/228 [00:00<00:02, 74.76it/s]clips:  11%|█         | 25/228 [00:00<00:02, 84.45it/s]clips:  16%|█▌        | 37/228 [00:00<00:01, 97.88it/s]clips:  21%|██        | 47/228 [00:27<03:00,  1.00it/s]clips:  86%|████████▋ | 197/228 [00:32<00:04,  6.96it/s]clips:  93%|█████████▎| 212/228 [00:33<00:02,  7.68it/s]clips:  96%|█████████▌| 219/228 [00:41<00:01,  4.94it/s]clips:  98%|█████████▊| 224/228 [00:46<00:01,  3.93it/s]clips: 100%|█████████▉| 227/228 [00:49<00:00,  3.34it/s]clips: 100%|██████████| 228/228 [00:50<00:00,  4.50it/s]
+features in data/features/clip ({'backbone': 'clip', 'crops': ['full', 'center', 'batting'], 'dim': 1536, 'pretrained': True, 'fps': 5.0})
+
+=== [07:37:03] train ===
+clips per split / class:
+split   test  train  val
+label                   
+four       6     16    4
+normal    18     54   15
+six       10     24    7
+wide      16     46   12
+training classes: ['normal', 'wide', 'four', 'six'] | class weights: [0.65, 0.76, 2.19, 1.46]
+{'epoch': 1, 'train_loss': 1.5198, 'train_eval_acc': 0.7214, 'train_eval_loss': 0.9572, 'val_acc': 0.6842, 'val_macro_f1': 0.5421, 'val_loss': 0.9403}
+{'epoch': 5, 'train_loss': 0.5943, 'train_eval_acc': 0.9929, 'train_eval_loss': 0.1412, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.1241}
+{'epoch': 10, 'train_loss': 0.4011, 'train_eval_acc': 0.9929, 'train_eval_loss': 0.104, 'val_acc': 0.9737, 'val_macro_f1': 0.9811, 'val_loss': 0.1401}
+{'epoch': 15, 'train_loss': 0.3736, 'train_eval_acc': 1.0, 'train_eval_loss': 0.1438, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.1581}
+{'epoch': 20, 'train_loss': 0.3779, 'train_eval_acc': 1.0, 'train_eval_loss': 0.1633, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.1942}
+{'epoch': 25, 'train_loss': 0.3697, 'train_eval_acc': 1.0, 'train_eval_loss': 0.1208, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.1636}
+{'epoch': 30, 'train_loss': 0.332, 'train_eval_acc': 1.0, 'train_eval_loss': 0.1188, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.1686}
+early stop at epoch 32
+best epoch 12 -> runs/final/best.pt
+pooled-feature logistic-regression baseline: {'val': {'acc': 1.0, 'macro_f1': 1.0}, 'test': {'acc': 1.0, 'macro_f1': 1.0}}
+
+=== [07:37:55] evaluate on held-out test split ===
+              precision    recall  f1-score   support
+
+      normal       1.00      1.00      1.00        18
+        wide       1.00      1.00      1.00        16
+        four       1.00      1.00      1.00         6
+         six       1.00      1.00      1.00        10
+
+    accuracy                           1.00        50
+   macro avg       1.00      1.00      1.00        50
+weighted avg       1.00      1.00      1.00        50
+
+accuracy 1.000  macro-F1 1.000  | boundary-merged macro-F1 1.000
+-> runs/final/eval
+learning curves: runs/final/learning_curves.png
+
+=== [07:38:06] 3D CNN comparison: fine-tune R(2+1)D-18 on the same split ===
+device: cuda
+using the split from runs/final/splits.csv
+split   test  train  val
+label                   
+four       6     16    4
+normal    18     54   15
+six       10     24    7
+wide      16     46   12
+caching clips (once):   0%|          | 0/228 [00:00<?, ?it/s]caching clips (once):   3%|▎         | 7/228 [00:00<00:03, 64.37it/s]caching clips (once):   7%|▋         | 16/228 [00:00<00:02, 78.78it/s]caching clips (once):  11%|█         | 24/228 [00:00<00:02, 77.25it/s]caching clips (once):  14%|█▍        | 32/228 [00:00<00:02, 75.05it/s]caching clips (once):  18%|█▊        | 41/228 [00:02<00:15, 12.46it/s]caching clips (once):  21%|██        | 47/228 [00:25<03:17,  1.09s/it]caching clips (once):  21%|██        | 48/228 [00:26<03:15,  1.09s/it]caching clips (once):  23%|██▎       | 52/228 [00:26<02:23,  1.23it/s]caching clips (once):  25%|██▌       | 57/228 [00:26<01:36,  1.76it/s]caching clips (once):  28%|██▊       | 64/228 [00:26<00:58,  2.82it/s]caching clips (once):  30%|███       | 69/228 [00:26<00:41,  3.83it/s]caching clips (once):  33%|███▎      | 76/228 [00:26<00:26,  5.78it/s]caching clips (once):  36%|███▌      | 81/228 [00:26<00:19,  7.45it/s]caching clips (once):  38%|███▊      | 86/228 [00:27<00:14,  9.54it/s]caching clips (once):  43%|████▎     | 98/228 [00:27<00:07, 17.31it/s]caching clips (once):  50%|█████     | 114/228 [00:27<00:03, 29.91it/s]caching clips (once):  54%|█████▍    | 123/228 [00:27<00:03, 34.21it/s]caching clips (once):  58%|█████▊    | 132/228 [00:27<00:02, 40.90it/s]caching clips (once):  61%|██████▏   | 140/228 [00:27<00:01, 46.06it/s]caching clips (once):  65%|██████▍   | 148/228 [00:27<00:01, 51.72it/s]caching clips (once):  68%|██████▊   | 156/228 [00:27<00:01, 53.32it/s]caching clips (once):  73%|███████▎  | 167/228 [00:27<00:00, 65.07it/s]caching clips (once):  77%|███████▋  | 176/228 [00:28<00:00, 68.82it/s]caching clips (once):  81%|████████  | 185/228 [00:28<00:00, 68.54it/s]caching clips (once):  85%|████████▍ | 193/228 [00:28<00:00, 70.35it/s]caching clips (once):  88%|████████▊ | 201/228 [00:33<00:05,  4.94it/s]caching clips (once):  95%|█████████▌| 217/228 [00:34<00:01,  7.72it/s]caching clips (once):  97%|█████████▋| 222/228 [00:40<00:01,  3.07it/s]caching clips (once):  99%|█████████▉| 226/228 [00:45<00:00,  2.26it/s]caching clips (once): 100%|██████████| 228/228 [00:47<00:00,  4.81it/s]
+trainable parameters: 23,498,089 of 31,302,690
+{'epoch': 1, 'train_loss': 1.1223, 'train_eval_acc': 0.9786, 'train_eval_loss': 0.1425, 'val_acc': 0.8684, 'val_macro_f1': 0.8556, 'val_loss': 0.3177}
+{'epoch': 2, 'train_loss': 0.6281, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0288, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1725}
+{'epoch': 3, 'train_loss': 0.4939, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0226, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1577}
+{'epoch': 4, 'train_loss': 0.4367, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0607, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.2603}
+{'epoch': 5, 'train_loss': 0.4685, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0408, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1746}
+{'epoch': 6, 'train_loss': 0.4729, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0352, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1662}
+{'epoch': 7, 'train_loss': 0.4776, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0416, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.2029}
+{'epoch': 8, 'train_loss': 0.4414, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0343, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1565}
+{'epoch': 9, 'train_loss': 0.4664, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0369, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1702}
+{'epoch': 10, 'train_loss': 0.4295, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0368, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.157}
+{'epoch': 11, 'train_loss': 0.4484, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0326, 'val_acc': 0.9211, 'val_macro_f1': 0.9062, 'val_loss': 0.1758}
+{'epoch': 12, 'train_loss': 0.4473, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0462, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1575}
+{'epoch': 13, 'train_loss': 0.4128, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0507, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1581}
+{'epoch': 14, 'train_loss': 0.4101, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0347, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.1813}
+{'epoch': 15, 'train_loss': 0.4193, 'train_eval_acc': 1.0, 'train_eval_loss': 0.049, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.2021}
+{'epoch': 16, 'train_loss': 0.4046, 'train_eval_acc': 1.0, 'train_eval_loss': 0.0579, 'val_acc': 0.9474, 'val_macro_f1': 0.9273, 'val_loss': 0.2388}
+early stop at epoch 16
+best epoch 8 -> runs/final/r2plus1d/best.pt
+
+R(2+1)D-18 test: accuracy 1.000  macro-F1 1.000  (n=50)
+CLIP+TCN   test: accuracy 1.000  macro-F1 1.000  (n=50)
+
+=== [07:42:55] ensemble: TCN + 3D CNN (calibrated), compare fusion rules ===
+temperatures (fitted on 38 validation clips): TCN 0.50, 3D CNN 0.79   (>1 = model was over-confident)
+
+rule                    val acc  val F1 | test acc  test F1  test NLL
+tcn                       1.000   1.000 |    1.000    1.000     0.055
+cnn3d                     0.947   0.927 |    1.000    1.000     0.113
+max_conf_raw              1.000   1.000 |    1.000    1.000     0.046
+max_conf_calibrated       1.000   1.000 |    1.000    1.000     0.006
+average_calibrated        1.000   1.000 |    1.000    1.000     0.036  <- final
+
+the two models agree on 100% of test clips (an ensemble can only help where they disagree)
+-> runs/final/ensemble/ensemble.json, predictions.csv
+
+=== [07:43:34] 5-fold cross-validation by match group ===
+distinct groups per class: {'four': 26, 'normal': 57, 'six': 18, 'wide': 37}
+
+=== fold 1/5: train 137, val 46, test 45 clips ===
+fold 0: accuracy 1.000  macro-F1 1.000   (baseline acc 1.000)
+
+=== fold 2/5: train 136, val 46, test 46 clips ===
+fold 1: accuracy 1.000  macro-F1 1.000   (baseline acc 1.000)
+
+=== fold 3/5: train 136, val 46, test 46 clips ===
+fold 2: accuracy 0.978  macro-F1 0.961   (baseline acc 0.978)
+
+=== fold 4/5: train 137, val 45, test 46 clips ===
+fold 3: accuracy 1.000  macro-F1 1.000   (baseline acc 1.000)
+
+=== fold 5/5: train 138, val 45, test 45 clips ===
+fold 4: accuracy 1.000  macro-F1 1.000   (baseline acc 0.933)
+
+=== 5-fold cross-validation (grouped by match) ===
+  accuracy             0.996 +- 0.009   (min 0.978, max 1.000)
+  macro_f1             0.992 +- 0.016   (min 0.961, max 1.000)
+  baseline_accuracy    0.982 +- 0.026   (min 0.933, max 1.000)
+  baseline_macro_f1    0.982 +- 0.022   (min 0.950, max 1.000)
+  f1_normal            1.000 +- 0.000   (min 1.000, max 1.000)
+  f1_wide              1.000 +- 0.000   (min 1.000, max 1.000)
+  f1_four              0.982 +- 0.036   (min 0.909, max 1.000)
+  f1_six               0.987 +- 0.027   (min 0.933, max 1.000)
+-> runs/final/cv/cv_summary.json
+
+=== [07:49:07] render demo videos from /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test ===
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Four_runs_0018.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 7980.94it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: four (0.49); events: [('four', 2.8, 6.84)]
+wrote outputs/Four_runs_0018_activity.mp4 + CSV/JSON in 7.8s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Four_runs_0102.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 8771.57it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: four (0.50); events: [('four', 3.2, 5.48)]
+wrote outputs/Four_runs_0102_activity.mp4 + CSV/JSON in 36.1s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Four_runs_0339.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 13015.08it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: six (0.84); events: [('six', 0.0, 3.12)]
+wrote outputs/Four_runs_0339_activity.mp4 + CSV/JSON in 1.9s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Others_0001.mp4
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 9002.68it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+clip verdict: six (0.54); events: [('six', 0.0, 5.24)]
+wrote outputs/Others_0001_activity.mp4 + CSV/JSON in 20.0s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Others_0040.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 10507.83it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: six (0.59); events: [('six', 0.0, 3.32)]
+wrote outputs/Others_0040_activity.mp4 + CSV/JSON in 32.2s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Others_0222.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 11488.41it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: six (0.59); events: [('six', 0.0, 5.87)]
+wrote outputs/Others_0222_activity.mp4 + CSV/JSON in 21.5s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Six_runs_0030.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 10651.25it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: six (0.93); events: [('six', 0.0, 11.84)]
+wrote outputs/Six_runs_0030_activity.mp4 + CSV/JSON in 20.4s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Six_runs_0038.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 6411.25it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: six (0.95); events: [('six', 0.0, 5.24)]
+wrote outputs/Six_runs_0038_activity.mp4 + CSV/JSON in 22.0s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Six_runs_0249.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 14826.63it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: six (0.98); events: [('six', 0.0, 8.0)]
+wrote outputs/Six_runs_0249_activity.mp4 + CSV/JSON in 22.0s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Wicket_0017.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 7558.46it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: four (0.51); events: [('four', 5.6, 7.44)]
+wrote outputs/Wicket_0017_activity.mp4 + CSV/JSON in 41.3s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Wicket_0140.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 9234.39it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: six (0.49); events: [('six', 0.0, 3.72)]
+wrote outputs/Wicket_0140_activity.mp4 + CSV/JSON in 6.3s
+--> /mnt/c/Users/ROHAN/OneDrive/Desktop/edgefleet/edgefleet-cricket/data/external_test/Wicket_0166.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 7524.83it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clip verdict: six (0.92); events: [('six', 0.0, 5.24)]
+wrote outputs/Wicket_0166_activity.mp4 + CSV/JSON in 17.8s
+
+=== summary ===
+test clips: 50   accuracy: 1.000   macro-F1: 1.000   (boundary-merged macro-F1: 1.000)
+  normal   P=1.00 R=1.00 F1=1.00 n=18
+  wide     P=1.00 R=1.00 F1=1.00 n=16
+  four     P=1.00 R=1.00 F1=1.00 n=6
+  six      P=1.00 R=1.00 F1=1.00 n=10

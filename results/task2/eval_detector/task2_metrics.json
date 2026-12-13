@@ -1,0 +1,413 @@
+{
+  "roles": {
+    "accuracy": 0.5905511811023622,
+    "n_tracks": 127,
+    "n_clips": 12,
+    "per_role": {
+      "striker": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 14.0
+      },
+      "non_striker": {
+        "precision": 1.0,
+        "recall": 0.125,
+        "f1-score": 0.2222222222222222,
+        "support": 16.0
+      },
+      "umpire": {
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4444444444444444,
+        "support": 12.0
+      },
+      "wicketkeeper": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 15.0
+      },
+      "other": {
+        "precision": 0.5948275862068966,
+        "recall": 0.9857142857142858,
+        "f1-score": 0.7419354838709677,
+        "support": 70.0
+      }
+    },
+    "macro_f1": 0.2817204301075269,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        14
+      ],
+      [
+        0,
+        2,
+        1,
+        3,
+        10
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        69
+      ]
+    ],
+    "labels": [
+      "striker",
+      "non_striker",
+      "umpire",
+      "wicketkeeper",
+      "other"
+    ],
+    "errors": [
+      {
+        "video": "Four_runs_0018.mp4",
+        "track_id": "1",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Four_runs_0018.mp4",
+        "track_id": "3",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Four_runs_0018.mp4",
+        "track_id": "5",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Four_runs_0102.mp4",
+        "track_id": "4",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Four_runs_0102.mp4",
+        "track_id": "6",
+        "pred_role": "other",
+        "true_role": "umpire"
+      },
+      {
+        "video": "Four_runs_0102.mp4",
+        "track_id": "7",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Four_runs_0102.mp4",
+        "track_id": "9",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Others_0001.mp4",
+        "track_id": "2",
+        "pred_role": "other",
+        "true_role": "umpire"
+      },
+      {
+        "video": "Others_0001.mp4",
+        "track_id": "6",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Others_0001.mp4",
+        "track_id": "7",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Others_0001.mp4",
+        "track_id": "8",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Others_0001.mp4",
+        "track_id": "26",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Others_0001.mp4",
+        "track_id": "27",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Others_0001.mp4",
+        "track_id": "28",
+        "pred_role": "other",
+        "true_role": "umpire"
+      },
+      {
+        "video": "Others_0040.mp4",
+        "track_id": "2",
+        "pred_role": "other",
+        "true_role": "umpire"
+      },
+      {
+        "video": "Others_0040.mp4",
+        "track_id": "3",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Others_0040.mp4",
+        "track_id": "4",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Others_0040.mp4",
+        "track_id": "5",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Others_0040.mp4",
+        "track_id": "23",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Others_0222.mp4",
+        "track_id": "36",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Others_0222.mp4",
+        "track_id": "38",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Others_0222.mp4",
+        "track_id": "40",
+        "pred_role": "umpire",
+        "true_role": "other"
+      },
+      {
+        "video": "Six_runs_0030.mp4",
+        "track_id": "2",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Six_runs_0030.mp4",
+        "track_id": "3",
+        "pred_role": "other",
+        "true_role": "umpire"
+      },
+      {
+        "video": "Six_runs_0030.mp4",
+        "track_id": "5",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Six_runs_0030.mp4",
+        "track_id": "7",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Six_runs_0030.mp4",
+        "track_id": "14",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Six_runs_0038.mp4",
+        "track_id": "3",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Six_runs_0038.mp4",
+        "track_id": "4",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Six_runs_0038.mp4",
+        "track_id": "5",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Six_runs_0038.mp4",
+        "track_id": "13",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Six_runs_0249.mp4",
+        "track_id": "1",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Six_runs_0249.mp4",
+        "track_id": "2",
+        "pred_role": "other",
+        "true_role": "umpire"
+      },
+      {
+        "video": "Six_runs_0249.mp4",
+        "track_id": "4",
+        "pred_role": "other",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Six_runs_0249.mp4",
+        "track_id": "5",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Wicket_0017.mp4",
+        "track_id": "2",
+        "pred_role": "other",
+        "true_role": "umpire"
+      },
+      {
+        "video": "Wicket_0017.mp4",
+        "track_id": "4",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Wicket_0017.mp4",
+        "track_id": "17",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Wicket_0017.mp4",
+        "track_id": "20",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Wicket_0017.mp4",
+        "track_id": "21",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Wicket_0017.mp4",
+        "track_id": "45",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Wicket_0140.mp4",
+        "track_id": "3",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Wicket_0140.mp4",
+        "track_id": "4",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Wicket_0140.mp4",
+        "track_id": "5",
+        "pred_role": "wicketkeeper",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Wicket_0140.mp4",
+        "track_id": "10",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Wicket_0140.mp4",
+        "track_id": "15",
+        "pred_role": "umpire",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Wicket_0166.mp4",
+        "track_id": "11",
+        "pred_role": "other",
+        "true_role": "striker"
+      },
+      {
+        "video": "Wicket_0166.mp4",
+        "track_id": "12",
+        "pred_role": "other",
+        "true_role": "umpire"
+      },
+      {
+        "video": "Wicket_0166.mp4",
+        "track_id": "14",
+        "pred_role": "wicketkeeper",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Wicket_0166.mp4",
+        "track_id": "15",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      },
+      {
+        "video": "Wicket_0166.mp4",
+        "track_id": "31",
+        "pred_role": "wicketkeeper",
+        "true_role": "non_striker"
+      },
+      {
+        "video": "Wicket_0166.mp4",
+        "track_id": "32",
+        "pred_role": "other",
+        "true_role": "wicketkeeper"
+      }
+    ]
+  },
+  "tracking_mean": {
+    "frames": 151.083,
+    "shots": 2.333,
+    "end_on_shots": 1.083,
+    "tracks": 17.0,
+    "mean_track_len": 21.758,
+    "short_tracks_lt10": 0.431,
+    "relinked_tracks": 0.417,
+    "role_conflicts": 0.0,
+    "cover_striker": 0.0,
+    "cover_non_striker": 0.132,
+    "cover_umpire": 0.338,
+    "cover_wicketkeeper": 0.132,
+    "mean_players_per_frame": 2.988
+  }
+}

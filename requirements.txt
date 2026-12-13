@@ -1,0 +1,16 @@
+# Core dependencies (installed automatically by run_pipeline.sh into a virtual env).
+# torch / torchvision are installed by the script first: CUDA build if an NVIDIA GPU
+# is visible (nvidia-smi), otherwise the much smaller CPU build.
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40
+ultralytics>=8.3
+lap>=0.5.12      # ByteTrack association (player tracking, Task 2)
+opencv-python>=4.8
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+yt-dlp
+imageio-ffmpeg     # bundled ffmpeg binary, fallback when no system ffmpeg

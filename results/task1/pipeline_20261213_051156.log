@@ -1,0 +1,70 @@
+manifests: data/manifest_local.csv
+
+=== [05:11:56] extract clip features ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 11184.21it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clips:   0%|          | 0/161 [00:00<?, ?it/s]clips:   9%|▉         | 15/161 [00:00<00:00, 148.10it/s]clips:  20%|██        | 33/161 [00:00<00:00, 162.52it/s]clips:  31%|███       | 50/161 [00:00<00:01, 109.83it/s]clips:  39%|███▉      | 63/161 [00:00<00:00, 108.78it/s]clips:  48%|████▊     | 78/161 [00:00<00:00, 118.90it/s]clips:  58%|█████▊    | 94/161 [00:00<00:00, 128.93it/s]clips:  67%|██████▋   | 108/161 [00:00<00:00, 128.26it/s]clips:  76%|███████▌  | 122/161 [00:00<00:00, 131.14it/s]clips:  84%|████████▍ | 136/161 [00:01<00:00, 122.30it/s]clips:  94%|█████████▍| 151/161 [00:01<00:00, 129.45it/s]clips: 100%|██████████| 161/161 [00:01<00:00, 129.58it/s]
+features in data/features/clip ({'backbone': 'clip', 'crops': ['full', 'center', 'batting'], 'dim': 1536, 'pretrained': True, 'fps': 5.0})
+
+=== [05:12:01] train ===
+clips per split / class:
+split   test  train  val
+label                   
+normal    18     54   15
+wide      16     46   12
+training classes: ['normal', 'wide'] | class weights: [0.93, 1.09]
+{'epoch': 1, 'train_loss': 0.7642, 'val_acc': 0.963, 'val_macro_f1': 0.9628, 'val_loss': 0.4315}
+{'epoch': 5, 'train_loss': 0.2133, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0168}
+{'epoch': 10, 'train_loss': 0.1414, 'val_acc': 0.9259, 'val_macro_f1': 0.9233, 'val_loss': 0.1563}
+{'epoch': 15, 'train_loss': 0.1119, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0438}
+{'epoch': 20, 'train_loss': 0.1008, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0234}
+{'epoch': 25, 'train_loss': 0.0978, 'val_acc': 1.0, 'val_macro_f1': 1.0, 'val_loss': 0.0205}
+early stop at epoch 27
+best epoch 7 -> runs/kaggle_wide_v2/best.pt
+pooled-feature logistic-regression baseline: {'val': {'acc': 1.0, 'macro_f1': 1.0}, 'test': {'acc': 1.0, 'macro_f1': 1.0}}
+
+=== [05:12:26] evaluate on held-out test split ===
+              precision    recall  f1-score   support
+
+      normal       1.00      1.00      1.00        18
+        wide       1.00      1.00      1.00        16
+
+    accuracy                           1.00        34
+   macro avg       1.00      1.00      1.00        34
+weighted avg       1.00      1.00      1.00        34
+
+accuracy 1.000  macro-F1 1.000  | boundary-merged macro-F1 1.000
+-> runs/kaggle_wide_v2/eval
+
+=== summary ===
+test clips: 34   accuracy: 1.000   macro-F1: 1.000   (boundary-merged macro-F1: 1.000)
+  normal   P=1.00 R=1.00 F1=1.00 n=18
+  wide     P=1.00 R=1.00 F1=1.00 n=16

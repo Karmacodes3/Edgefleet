@@ -1,0 +1,16 @@
+video,track_id,image,pred_role,pred_sub_role,true_role
+Wicket_0166.mp4,1,Wicket_0166_track1.jpg,other,unassigned,other
+Wicket_0166.mp4,2,Wicket_0166_track2.jpg,other,unassigned,other
+Wicket_0166.mp4,3,Wicket_0166_track3.jpg,other,unassigned,other
+Wicket_0166.mp4,4,Wicket_0166_track4.jpg,other,unassigned,other
+Wicket_0166.mp4,5,Wicket_0166_track5.jpg,other,unassigned,other
+Wicket_0166.mp4,7,Wicket_0166_track7.jpg,other,unassigned,other
+Wicket_0166.mp4,9,Wicket_0166_track9.jpg,other,unassigned,other
+Wicket_0166.mp4,11,Wicket_0166_track11.jpg,striker,,striker
+Wicket_0166.mp4,12,Wicket_0166_track12.jpg,umpire,,umpire
+Wicket_0166.mp4,13,Wicket_0166_track13.jpg,other,bowler,other
+Wicket_0166.mp4,14,Wicket_0166_track14.jpg,non_striker,,non_striker
+Wicket_0166.mp4,15,Wicket_0166_track15.jpg,wicketkeeper,,wicketkeeper
+Wicket_0166.mp4,30,Wicket_0166_track30.jpg,other,bowler,other
+Wicket_0166.mp4,31,Wicket_0166_track31.jpg,non_striker,,non_striker
+Wicket_0166.mp4,32,Wicket_0166_track32.jpg,wicketkeeper,,wicketkeeper

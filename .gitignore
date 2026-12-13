@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.venv/
+data/clips/
+data/features/
+data/manifest.csv
+# keep trained weights: commit runs/<run>/best.pt (or attach to a GitHub Release)
+weights/*.task
+*.pt
+!weights/cricket_ball.pt
+!runs/**/best.pt
+data/raw/**/*.mp4
+data/demo/*.mp4
+data/sources_local.csv
+data/manifest_*.csv
+logs/
+data/video_cache/
+
+# raw / third-party footage and caches: never commit
+data/external_test/
+data/clips/
+data/features/
+data/video_cache/
+data/*.csv
+logs/
+outputs/
+outputs_v3/
+runs/**/eval_*/
+runs/role_detector/train/weights/last.pt
+runs/final_v4/r2plus1d/best.pt
+outputs*/
+data/downloads/
+runs/*
+!runs/final_v4/
+!runs/role_detector/
